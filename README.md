@@ -30,9 +30,10 @@
 
 ---
 
-## 🗺️ 六科全考点实时进度思维导图（每日点亮）
+## 🗺️ 六科全考点实时进度思维导图（点击各科展开 / 收起）
 
-### 1️⃣ 📐 数学（全国Ⅰ卷 19 题 · 冲 105–110 分）
+<details>
+<summary><b>📐 数学（42% · 当前：🔥 解三角形 P79–80 → 冲 105–110 分）</b></summary>
 
 ```mermaid
 flowchart LR
@@ -99,7 +100,10 @@ flowchart LR
     class M6_3,M8_2 skip
 ```
 
-### 2️⃣ ⚡ 物理（福建原始分 · 冲 68–72 分）
+</details>
+
+<details>
+<summary><b>⚡ 物理（10% · 当前：🔥 静电场 第1,3集 → 冲 68–72 分）</b></summary>
 
 ```mermaid
 flowchart LR
@@ -157,7 +161,10 @@ flowchart LR
     class P4_4,P6_4 skip
 ```
 
-### 3️⃣ 🧪 化学（福建赋分 · 卷面 68+ → 赋分 78+）
+</details>
+
+<details>
+<summary><b>🧪 化学（15% · 当前：🔥 钠氯 P25 明日破冰 → 赋分 78+）</b></summary>
 
 ```mermaid
 flowchart LR
@@ -216,7 +223,10 @@ flowchart LR
     class C5_4 skip
 ```
 
-### 4️⃣ 🧬 生物（福建赋分 · 卷面 75+ → 赋分 82+）
+</details>
+
+<details>
+<summary><b>🧬 生物（14% · 当前：🔥 P12 收尾细胞分子 → 赋分 82+）</b></summary>
 
 ```mermaid
 flowchart LR
@@ -271,7 +281,10 @@ flowchart LR
     class B2_5 skip
 ```
 
-### 5️⃣ 📖 语文（75 → 95–100 分）
+</details>
+
+<details>
+<summary><b>📖 语文（12% · 当前：🔥 每日 15m 古诗文 + 周日作文骨架 → 冲 95–100）</b></summary>
 
 ```mermaid
 flowchart LR
@@ -307,7 +320,10 @@ flowchart LR
     class CH3 skip
 ```
 
-### 6️⃣ 🔤 英语（冲刺 85–95 分）
+</details>
+
+<details>
+<summary><b>🔤 英语（15% · 当前：🔥 校内 1.5h 墨墨滚词不断链 → 冲 85–95）</b></summary>
 
 ```mermaid
 flowchart LR
@@ -346,6 +362,8 @@ flowchart LR
     class E3,E3_1,E3_2,E3_3 normal
     class E4 skip
 ```
+
+</details>
 
 ---
 
