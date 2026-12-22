@@ -9,7 +9,7 @@
 ![Target](https://img.shields.io/badge/目标-520--535分%20冲刺一本-16a34a?style=for-the-badge)
 ![Phase](https://img.shields.io/badge/当前阶段-60天一轮夯基%20·%20Week%201-ea580c?style=for-the-badge)
 
-[📋 60天总计划](./60day_plan.md) · [🔍 福建真题ROI与舍弃清单](./fujian_exam_roi.md) · [🎬 四科精确网课链接库](./courses_catalog.md) · [📊 实时进度看板](./progress.md) · [📝 每日打卡日志](./daily_log.md)
+[📋 60天总计划](./60day_plan.md) · [🔍 福建真题ROI与舍弃清单](./fujian_exam_roi.md) · [🎬 四科精确网课链接库](./courses_catalog.md) · [📑 试卷全貌实审索引](./papers_index.md) · [📊 实时进度看板](./progress.md) · [📝 每日打卡日志](./daily_log.md)
 
 </div>
 
@@ -52,7 +52,7 @@ flowchart LR
 | **化学** | [一化儿全集](https://www.bilibili.com/video/BV1Qi4y1R7tW/) | P3–P23 分类/离子/氧还已熟 | **P25 钠及化合物** | 《化学必刷 100 讲》 | 🟢 待启动 |
 | **生物** | [一生儿全集](https://www.bilibili.com/video/BV1YC4y1o7E3/) | 已完结 P4–P10 + **P11** | **P12 物质鉴定实验** | 《生物必刷 100 讲》 | 🟢 推进中 |
 | **物理** | [跳跳学长必修三](https://www.bilibili.com/video/BV1eZ4y1h7wi/) | **第 1 集已破冰！** | **第 3 集 库仑定律** | 《解题觉醒》 | 🟢 已破冰 |
-| **试卷包** | 第 1 批 12 份（方案 A） | 已全部核对并下单打印 | 待到货编号 `C1-a`~`P2` | 规划老师主动点名开考 | ✅ 已打印 |
+| **试卷包** | 第 1 批 12 份（方案 A） | **全部 12 份已逐页实审并云端归档** | 详见 [`papers_index.md`](./papers_index.md) | 规划老师按纯本章清单点名开考 | ✅ 已归档·0本地占用 |
 
 ---
 
@@ -63,6 +63,7 @@ flowchart LR
 | [**`60day_plan.md`**](./60day_plan.md) | 60 天完整排期、校准后每周推进表、走读作息切割与测试节奏 | 每周日复盘、核对大方向时看 |
 | [**`fujian_exam_roi.md`**](./fujian_exam_roi.md) | **2024–2026 福建真题 + 质检 + 知乎/B站交集深度调研**（必啃 vs 舍弃） | 遇到超难题怀疑要不要死磕时看 |
 | [**`courses_catalog.md`**](./courses_catalog.md) | 数/化/生/物四科精选 **330+ 集精确 B 站直达链接库** | 随时点链接看课（规划老师每日也直接发） |
+| [**`papers_index.md`**](./papers_index.md) | **第 1 批 12 份试卷逐题实审索引**（纯本章题 vs 跨章跳过题号 + 云端分支链接） | 每次考卷前核对跳过题号、防跨章踩坑 |
 | [**`progress.md`**](./progress.md) | 实时进度表、12 份试卷成绩追踪与待办里程碑 | 每次同步后一眼掌握全局进度 |
 | [**`daily_log.md`**](./daily_log.md) | 每日晚间打卡、体感复盘与次日三档任务归档 | 回顾自己每天走过的脚印 |
 | [**`GEMINI.md`**](./GEMINI.md) | Antigravity 规划老师核心记忆规则（自动生效） | 打开本文件夹为工作区时 AI 自动读取 |
