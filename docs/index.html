@@ -1,0 +1,1017 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2027 福建高考 · 六科 4 级精细交互脑图 & 双轨进度看板</title>
+<style>
+  :root {
+    --bg: #0b1120;
+    --panel: #111827;
+    --panel2: #1e293b;
+    --border: #263449;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --accent: #38bdf8;
+    --done-bg: #052e16; --done-bd: #22c55e; --done-tx: #bbf7d0;
+    --act-bg: #431407; --act-bd: #f97316; --act-tx: #fed7aa;
+    --core-bg: #0c2340; --core-bd: #3b82f6; --core-tx: #bfdbfe;
+    --norm-bg: #1e293b; --norm-bd: #64748b; --norm-tx: #e2e8f0;
+    --skip-bg: #18181b; --skip-bd: #52525b; --skip-tx: #a1a1aa;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 100%; height: 100%; overflow: hidden;
+    background: var(--bg); color: var(--text);
+    font-family: "Microsoft YaHei", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    user-select: none;
+  }
+  /* Top Toolbar */
+  .topbar {
+    height: 54px; background: rgba(17, 24, 39, 0.96);
+    border-bottom: 1px solid var(--border);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 14px; gap: 10px; position: relative; z-index: 20;
+  }
+  .tabs { display: flex; gap: 6px; align-items: center; flex-wrap: nowrap; overflow-x: auto; }
+  .tab {
+    background: #162033; border: 1px solid #263449; color: #cbd5e1;
+    padding: 6px 12px; border-radius: 9px; font-size: 13px; font-weight: 600;
+    cursor: pointer; display: flex; align-items: center; gap: 6px; white-space: nowrap;
+    transition: all .15s ease;
+  }
+  .tab:hover { border-color: #38bdf8; color: #fff; }
+  .tab.active { background: #1d4ed8; border-color: #60a5fa; color: #fff; box-shadow: 0 0 12px rgba(59,130,246,.35); }
+  .tab .pct { font-size: 11px; padding: 1px 6px; border-radius: 99px; background: rgba(0,0,0,.28); }
+  .tab .lag { color: #fca5a5; }
+  .tab .sync { color: #86efac; }
+
+  .controls { display: flex; align-items: center; gap: 6px; }
+  .search-box {
+    background: #0f172a; border: 1px solid #334155; color: #f8fafc;
+    border-radius: 8px; padding: 5px 10px; font-size: 12.5px; width: 155px;
+    outline: none;
+  }
+  .search-box:focus { border-color: #38bdf8; width: 195px; transition: width .2s; }
+  .btn {
+    background: #1e293b; border: 1px solid #334155; color: #e2e8f0;
+    padding: 5px 10px; border-radius: 8px; font-size: 12px; font-weight: 600;
+    cursor: pointer; white-space: nowrap; transition: all .15s;
+  }
+  .btn:hover { background: #334155; border-color: #60a5fa; color: #fff; }
+  .btn-primary { background: #0369a1; border-color: #38bdf8; color: #fff; }
+  .btn-primary:hover { background: #0284c7; }
+
+  /* Subject Info Strip */
+  .subbar {
+    height: 36px; background: #0f172a; border-bottom: 1px solid #1e293b;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 16px; font-size: 12px; color: var(--muted); z-index: 15; position: relative;
+  }
+  .subbar-left { display: flex; align-items: center; gap: 14px; }
+  .mini-bars { display: flex; align-items: center; gap: 10px; }
+  .mini-track { width: 110px; height: 7px; background: #1e293b; border-radius: 99px; overflow: hidden; display: inline-block; vertical-align: middle; }
+  .mini-fill-plan { height: 100%; background: linear-gradient(90deg, #38bdf8, #818cf8); border-radius: 99px; }
+  .mini-fill-act { height: 100%; border-radius: 99px; }
+  .legend { display: flex; align-items: center; gap: 12px; }
+  .dot { display: inline-block; width: 9px; height: 9px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
+
+  /* Canvas Viewport */
+  #stage {
+    width: 100%; height: calc(100% - 90px);
+    position: relative; overflow: hidden; cursor: grab;
+    background-image: radial-gradient(rgba(148,163,184,0.12) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+  #stage.dragging { cursor: grabbing; }
+  svg#mindmap { width: 100%; height: 100%; display: block; }
+
+  .link { fill: none; stroke-width: 1.8; opacity: 0.72; }
+  .node-g { cursor: pointer; }
+  .node-rect { rx: 9; ry: 9; stroke-width: 1.6; transition: filter .15s; }
+  .node-g:hover .node-rect { filter: brightness(1.18); }
+  .node-title { font-size: 13px; font-weight: 600; pointer-events: none; }
+  .node-sub { font-size: 10.5px; opacity: 0.85; pointer-events: none; }
+  .toggle-pill { cursor: pointer; }
+  .highlight .node-rect { stroke: #facc15 !important; stroke-width: 3px !important; filter: drop-shadow(0 0 8px rgba(250,204,21,.6)); }
+
+  /* Floating Inspector Card */
+  .inspector {
+    position: fixed; right: 16px; bottom: 16px; width: 320px;
+    background: rgba(17, 24, 39, 0.96); border: 1px solid #334155;
+    border-radius: 12px; padding: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.55);
+    z-index: 30; display: none;
+  }
+  .inspector.show { display: block; }
+  .insp-head { display: flex; justify-content: space-between; align-items: start; gap: 8px; margin-bottom: 8px; }
+  .insp-title { font-size: 14px; font-weight: 700; color: #f8fafc; line-height: 1.4; }
+  .insp-close { background: none; border: none; color: #94a3b8; font-size: 16px; cursor: pointer; }
+  .insp-meta { font-size: 12px; color: #cbd5e1; line-height: 1.6; margin-bottom: 10px; }
+  .insp-link {
+    display: inline-block; background: #0284c7; color: #fff; text-decoration: none;
+    padding: 5px 12px; border-radius: 7px; font-size: 12px; font-weight: 600;
+  }
+  .insp-link:hover { background: #0369a1; }
+
+  /* Floating Help */
+  .hint {
+    position: fixed; left: 16px; bottom: 14px;
+    background: rgba(15, 23, 42, 0.88); border: 1px solid #1e293b;
+    padding: 6px 12px; border-radius: 8px; font-size: 11.5px; color: #94a3b8;
+    z-index: 20; pointer-events: none;
+  }
+
+  /* Dashboard Modal */
+  .modal-mask {
+    position: fixed; inset: 0; background: rgba(2, 6, 23, 0.78);
+    display: none; align-items: center; justify-content: center; z-index: 50; padding: 20px;
+  }
+  .modal-mask.show { display: flex; }
+  .modal {
+    background: #0f172a; border: 1px solid #334155; border-radius: 14px;
+    max-width: 900px; width: 100%; padding: 20px; box-shadow: 0 20px 50px rgba(0,0,0,.65);
+  }
+  .modal-hd { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .modal-hd h2 { font-size: 17px; color: #f8fafc; }
+  .dash-row {
+    display: grid; grid-template-columns: 95px 1fr 90px 140px; align-items: center;
+    gap: 12px; background: #162033; border: 1px solid #24324a; border-radius: 10px;
+    padding: 10px 14px; margin-bottom: 8px;
+  }
+  .bar-stack { display: flex; flex-direction: column; gap: 5px; }
+  .bar-line { display: flex; align-items: center; gap: 8px; font-size: 11px; color: #94a3b8; }
+  .bar-bg { flex: 1; height: 8px; background: #0b1120; border-radius: 99px; overflow: hidden; }
+  .badge { font-size: 11.5px; font-weight: 700; padding: 3px 8px; border-radius: 99px; text-align: center; }
+  .b-ok { background: #064e3b; color: #6ee7b7; border: 1px solid #10b981; }
+  .b-warn { background: #451a03; color: #fcd34d; border: 1px solid #f59e0b; }
+  .b-lag { background: #450a0a; color: #fca5a5; border: 1px solid #ef4444; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="tabs" id="tabs"></div>
+  <div class="controls">
+    <input class="search-box" id="searchInput" placeholder="搜索考点 / P号 (回车定位)..." />
+    <button class="btn" onclick="expandToDepth(1)">1级</button>
+    <button class="btn" onclick="expandToDepth(2)">2级</button>
+    <button class="btn" onclick="expandToDepth(3)">3级</button>
+    <button class="btn" onclick="expandToDepth(9)">全展开</button>
+    <button class="btn" onclick="fitView()">🎯 适配全屏</button>
+    <button class="btn btn-primary" onclick="toggleModal(true)">📊 双轨总览</button>
+  </div>
+</div>
+
+<div class="subbar">
+  <div class="subbar-left" id="subbarInfo"></div>
+  <div class="legend">
+    <span><i class="dot" style="background:#22c55e"></i>已完成</span>
+    <span><i class="dot" style="background:#f97316"></i>当前攻克</span>
+    <span><i class="dot" style="background:#3b82f6"></i>福建重仓必拿</span>
+    <span><i class="dot" style="background:#64748b"></i>常规/二轮</span>
+    <span><i class="dot" style="background:#52525b;border:1px dashed #a1a1aa"></i>战略舍弃</span>
+  </div>
+</div>
+
+<div id="stage">
+  <svg id="mindmap">
+    <g id="viewport"></g>
+  </svg>
+</div>
+
+<div class="hint">🖱️ 滚轮缩放 · 左键拖拽平移 · 点击节点展开/收起 & 查看B站直达链接 · 告别上下长滚动</div>
+
+<div class="inspector" id="inspector">
+  <div class="insp-head">
+    <div class="insp-title" id="inspTitle"></div>
+    <button class="insp-close" onclick="closeInspector()">✕</button>
+  </div>
+  <div class="insp-meta" id="inspMeta"></div>
+  <div id="inspAction"></div>
+</div>
+
+<div class="modal-mask" id="dashModal" onclick="if(event.target===this)toggleModal(false)">
+  <div class="modal">
+    <div class="modal-hd">
+      <h2>📊 Day 9（2026-12-26）六科原规划 vs 实际双轨进度 & 预计追平时间</h2>
+      <button class="btn" onclick="toggleModal(false)">关闭</button>
+    </div>
+    <div id="dashBody"></div>
+  </div>
+</div>
+
+<script>
+// ======================== DATA: 2027 福建高考六科 4 级精细考纲脑图 ========================
+const SUBJECTS = [
+  {
+    id: "math", icon: "📐", name: "数学", goal: "105–110 / 150",
+    plan: 48, actual: 46, eta: "今晚 1h 追平",
+    note: "新高考Ⅰ卷19题模式：抓前115分基础中档，圆锥/导数/19题只抢第(1)问+步骤分",
+    tree: {
+      t: "📐 数学全考点 (目标 105–110)", s: "root", sub: "原规划48% · 实际46% · 差P81-82",
+      c: [
+        { t: "1. 前期基础模块", s: "done", sub: "已有底子 · 二轮保满分", c: [
+          { t: "集合与常用逻辑用语", s: "done", sub: "★ 送分必拿", c: [
+            { t: "集合交并补运算 & 含参端点", s: "done" },
+            { t: "充分必要条件 / 全称存在量词否定", s: "done" }
+          ]},
+          { t: "一元二次与基本不等式", s: "done", sub: "★ 送分必拿", c: [
+            { t: "一正二定三相等 & 凑项/1的代换", s: "done" },
+            { t: "含参二次不等式分类讨论", s: "done" }
+          ]},
+          { t: "函数概念与指对幂函数", s: "done", sub: "★★ 中档主干", c: [
+            { t: "定义域 / 单调性 / 奇偶性 / 对称周期", s: "done" },
+            { t: "指对幂比大小（中间值0/1法）", s: "done" },
+            { t: "函数零点存在定理与图像交点", s: "done" }
+          ]},
+          { t: "平面向量与复数", s: "done", sub: "★ 送分必拿", c: [
+            { t: "复数四则运算 / 模长 / 共轭 / 象限", s: "done" },
+            { t: "向量建系坐标运算 / 数量积与夹角投影", s: "done" }
+          ]}
+        ]},
+        { t: "2. 三角函数与恒等变换", s: "done", sub: "一数 P43–P65 已完结!", c: [
+          { t: "三角函数基础与诱导公式", s: "done", sub: "P43–P48", url: "https://www.bilibili.com/video/BV147411K7xu/?p=43", c: [
+            { t: "任意角 / 弧度制 / 扇形面积", s: "done" },
+            { t: "同角关系 sin²+cos²=1 与齐次式弦化切", s: "done" },
+            { t: "诱导公式奇变偶不变", s: "done" }
+          ]},
+          { t: "三角图像与性质", s: "done", sub: "P49–P55", url: "https://www.bilibili.com/video/BV147411K7xu/?p=49", c: [
+            { t: "sin/cos/tan 单调区间、对称轴、对称中心", s: "done" },
+            { t: "图像平移伸缩 & 参数 ω 范围求法", s: "done" },
+            { t: "整体换元法求值域", s: "done" }
+          ]},
+          { t: "三角恒等变换", s: "done", sub: "P57–P63, P65", url: "https://www.bilibili.com/video/BV147411K7xu/?p=57", c: [
+            { t: "两角和差公式 / 二倍角降幂升角", s: "done" },
+            { t: "辅助角公式 asinx+bcosx 合一变形", s: "done" },
+            { t: "⛔ 跳过 P56拔高 / P64和差化积", s: "skip" }
+          ]}
+        ]},
+        { t: "3. 解三角形 (进行中)", s: "active", sub: "★★★ 必拿13-15分大题", c: [
+          { t: "正余弦定理与解个数", s: "done", sub: "P79–P80 · 模块1-2全清!", url: "https://www.bilibili.com/video/BV147411K7xu/?p=79", c: [
+            { t: "正弦定理边角互化 & 外接圆 2R", s: "done" },
+            { t: "余弦定理求边求角 & 三角形面积公式", s: "done" },
+            { t: "三角形解的个数判定与测量应用", s: "done" }
+          ]},
+          { t: "边角化简与最值范围", s: "active", sub: "🔥 P81–P82 今晚收官 → 考M1", url: "https://www.bilibili.com/video/BV147411K7xu/?p=81", c: [
+            { t: "边角混合齐次化简 & 射影定理/中线角平分线", s: "active", url: "https://www.bilibili.com/video/BV147411K7xu/?p=81" },
+            { t: "锐角三角形角范围限制 + 均值不等式求最值", s: "active", url: "https://www.bilibili.com/video/BV147411K7xu/?p=82" },
+            { t: "⛔ 跳过 P83多三角形压轴 / P84奔驰定理", s: "skip" }
+          ]}
+        ]},
+        { t: "4. 数列全章", s: "core", sub: "★★★ 必拿大题 (P149–158 · 考M2)", url: "https://www.bilibili.com/video/BV147411K7xu/?p=149", c: [
+          { t: "等差与等比核心公式", s: "core", sub: "P149–P154", c: [
+            { t: "等差通项/前n项和/角标性质/Sn最值", s: "core" },
+            { t: "等比通项/前n项和(注意q=1讨论)/中项", s: "core" }
+          ]},
+          { t: "求通项四大通法", s: "core", sub: "P157", url: "https://www.bilibili.com/video/BV147411K7xu/?p=157", c: [
+            { t: "Sn与an作差法（必检n=1）", s: "core" },
+            { t: "累加法 / 累乘法 / 构造等比数列", s: "core" }
+          ]},
+          { t: "数列求和四大必考法", s: "core", sub: "P155–P156, P158", url: "https://www.bilibili.com/video/BV147411K7xu/?p=155", c: [
+            { t: "错位相减（等差×等比，必须算到底！）", s: "core" },
+            { t: "裂项相消（分式/根式/指数型）", s: "core" },
+            { t: "分组求和 / 并项求和 / 奇偶项分类", s: "core" },
+            { t: "⛔ 跳过 P159–P161 拔高十题", s: "skip" }
+          ]}
+        ]},
+        { t: "5. 立体几何与空间向量", s: "core", sub: "★★★ 15分铁饭碗大题 (19集)", url: "https://www.bilibili.com/video/BV147411K7xu/?p=87", c: [
+          { t: "几何体与外接球基础", s: "core", sub: "P87–P90, P99", c: [
+            { t: "柱锥台体积表面积 & 斜二测画法", s: "core" },
+            { t: "长方体补形 / 汉堡模型 / 垂面模型外接球", s: "core", url: "https://www.bilibili.com/video/BV147411K7xu/?p=99" },
+            { t: "⛔ 跳过 P98动点截面 / P100-101复杂内切球", s: "skip" }
+          ]},
+          { t: "传统平行与垂直证明", s: "core", sub: "P91–P97", url: "https://www.bilibili.com/video/BV147411K7xu/?p=92", c: [
+            { t: "线面平行（中位线/平行四边形辅助线）", s: "core" },
+            { t: "线面垂直 / 面面垂直互推（三垂线思想）", s: "core" }
+          ]},
+          { t: "空间向量建系满分专项", s: "core", sub: "★★★ P109–P115 必拿满分", url: "https://www.bilibili.com/video/BV147411K7xu/?p=109", c: [
+            { t: "建系求坐标 & 法向量秒算技巧", s: "core" },
+            { t: "线面角 sinθ / 二面角 cosθ（锐钝判断）", s: "core" },
+            { t: "点到平面距离 & 动点比例 λ 探索性问", s: "core" },
+            { t: "⛔ 跳过 P117–P118 历年最难压轴", s: "skip" }
+          ]}
+        ]},
+        { t: "6. 解析几何 (抓基础抢第1问)", s: "core", sub: "★★ 19集基础中档", url: "https://www.bilibili.com/video/BV147411K7xu/?p=119", c: [
+          { t: "直线与圆核心", s: "core", sub: "P119–P126, P129", c: [
+            { t: "斜率倾斜角 / 直线方程 / 点线距与对称", s: "core" },
+            { t: "圆的标准与一般方程 / 弦长与切线方程", s: "core" },
+            { t: "⛔ 跳过 P127–P128 隐圆阿氏圆", s: "skip" }
+          ]},
+          { t: "椭圆 / 双曲线 / 抛物线基础", s: "core", sub: "P130–P141 精选", url: "https://www.bilibili.com/video/BV147411K7xu/?p=130", c: [
+            { t: "标准方程 / 焦半径 / 焦点三角形", s: "core" },
+            { t: "离心率 e 的 3 大求法（齐次方程/几何）", s: "core" },
+            { t: "大题第(1)问求方程 + 设线联立写韦达抢步骤分", s: "core", url: "https://www.bilibili.com/video/BV147411K7xu/?p=134" },
+            { t: "⛔ 跳过 P142–P148 定点定值齐次化压轴", s: "skip" }
+          ]}
+        ]},
+        { t: "7. 概率统计 & 导数第1问", s: "normal", sub: "1.20质检诊断后二轮强化", c: [
+          { t: "概率统计 15 分大题", s: "core", sub: "★★★ 高频送分", c: [
+            { t: "排列组合 / 二项式展开通项", s: "core" },
+            { t: "独立性检验 χ² / 线性回归 / 分布列与期望", s: "core" },
+            { t: "条件概率 / 全概率公式 / 正态与二项分布", s: "core" }
+          ]},
+          { t: "导数基础与第(1)问", s: "normal", sub: "保 6-8 分基础", c: [
+            { t: "求导公式 / 在某点与过某点切线方程", s: "normal" },
+            { t: "含参单调性分类讨论 / 极值最值", s: "normal" }
+          ]},
+          { t: "⛔ 战略舍弃压轴黑洞", s: "skip", c: [
+            { t: "导数极值点偏移 / 隐零点放缩压轴", s: "skip" },
+            { t: "第 19 题新定义第(2)(3)问（只抢第1问4分）", s: "skip" }
+          ]}
+        ]}
+      ]
+    }
+  },
+  {
+    id: "physics", icon: "⚡", name: "物理", goal: "68–72 / 100",
+    plan: 16, actual: 11, eta: "本周末 3.5h 追平",
+    note: "福建原始分1分=1分！单线推进：电学(重仓实验) → 寒假满分收割热光原+力学基础",
+    tree: {
+      t: "⚡ 物理全考点 (福建原始分 68–72)", s: "root", sub: "原规划16% · 实际11% · 欠库仑/场强觉醒题",
+      c: [
+        { t: "1. 静电场 (主线进行中)", s: "active", sub: "跳跳1–40集精选 · 考P1必做题", c: [
+          { t: "电荷守恒与库仑定律", s: "done", sub: "第1,3集已看 · 急补觉醒!", url: "https://www.bilibili.com/video/BV1eZ4y1h7wi/", c: [
+            { t: "元电荷 / 起电方式 / 接触平分电量 (第1集✅)", s: "done", url: "https://www.bilibili.com/video/BV1eZ4y1h7wi/" },
+            { t: "库仑定律 F=kq1q2/r² 与静态平衡 (第3集✅)", s: "done", url: "https://www.bilibili.com/video/BV1Xr4y1t7Xg/" }
+          ]},
+          { t: "场强、电势与功能关系", s: "active", sub: "🔥 第7集已看 · 下接第8/10集", url: "https://www.bilibili.com/video/BV1WY4y1t7V6/", c: [
+            { t: "电场强度定义与点电荷场强 (第7集✅)", s: "done", url: "https://www.bilibili.com/video/BV1hr4y1b786/" },
+            { t: "场强叠加 & 电场线与匀强场 (第8,10,11集)", s: "active", url: "https://www.bilibili.com/video/BV1WY4y1t7V6/" },
+            { t: "电场力做功 / 电势能 / 电势差 / 等势面 (第12–16集)", s: "core", url: "https://www.bilibili.com/video/BV11t4y1W7tN/" },
+            { t: "U=Ed 关系 / 轨迹分析 / φ-x与E-x图像 (第19,21,26,39,40集)", s: "core", url: "https://www.bilibili.com/video/BV1FY4y1378Q/" }
+          ]},
+          { t: "电容器与带电粒子偏转", s: "core", sub: "★★★ 高频必考", c: [
+            { t: "电容器充放电 & U不变/Q不变动态分析 (第30–31集)", s: "core", url: "https://www.bilibili.com/video/BV1DY4y1G7mE/" },
+            { t: "直线加速 + 垂直偏转类平抛运动 (第33集)", s: "core", url: "https://www.bilibili.com/video/BV1sT411G73N/" },
+            { t: "⚡ 速过/可跳：第24,28–29集等量电荷细碎结论", s: "normal" },
+            { t: "⛔ 跳过：第2,4-6,9,34-38集示波器/周期场/竖直圆", s: "skip" }
+          ]}
+        ]},
+        { t: "2. 恒定电流", s: "core", sub: "★★ 第41–50集", url: "https://www.bilibili.com/video/BV1mT41177De/", c: [
+          { t: "电流、电阻与欧姆定律", s: "core", sub: "第41–44集", c: [
+            { t: "电流微观式 I=nqSv / 电阻定律 R=ρL/S", s: "core" },
+            { t: "串并联改表与分压分流计算", s: "core" }
+          ]},
+          { t: "闭合电路动态分析", s: "core", sub: "★★★ 必拿分 (第45,46,48,50集)", url: "https://www.bilibili.com/video/BV1td4y1S7sm/", c: [
+            { t: "电源电动势 E 与内阻 r / U-I 图像截距斜率", s: "core" },
+            { t: "串反并同 / 程序法动态电路分析", s: "core" },
+            { t: "⚡ 速过：第52–53集电动机与功率极值 (福建低频)", s: "normal" }
+          ]}
+        ]},
+        { t: "3. 电学实验 (绝对重仓金矿!)", s: "core", sub: "★★★ 第55–62,65集 · 考P2整卷", url: "https://www.bilibili.com/video/BV1tU4y1Y75h/", c: [
+          { t: "仪器读数与电路选择", s: "core", sub: "第55–58集", c: [
+            { t: "游标卡尺 / 螺旋测微器 / 电表估读规则", s: "core" },
+            { t: "电流表内外接（大内偏大、小外偏小）", s: "core" },
+            { t: "分压与限流接法选择 & 实物连线技巧", s: "core" }
+          ]},
+          { t: "五大必考电学实验", s: "core", sub: "第59–62,65集", url: "https://www.bilibili.com/video/BV1sa411K7Zj/", c: [
+            { t: "电表改装与半偏法测内阻", s: "core" },
+            { t: "多用电表欧姆档原理、调零与中值电阻", s: "core" },
+            { t: "伏安法测金属丝电阻率", s: "core" },
+            { t: "伏安法测电源电动势 E 和内阻 r（误差分析）", s: "core", url: "https://www.bilibili.com/video/BV1SY4y1c7Dq/" }
+          ]}
+        ]},
+        { t: "4. 磁场与电磁感应", s: "core", sub: "★★ 抓基础弃复合场压轴", url: "https://www.bilibili.com/video/BV13B4y1L7iG/", c: [
+          { t: "安培力与洛伦兹力", s: "core", sub: "第66–70, 74–76集", c: [
+            { t: "安培定则 / 左手定则 / 安培力斜面平衡", s: "core" },
+            { t: "洛伦兹力 R=mv/qB, T=2πm/qB & 单边界轨迹", s: "core" },
+            { t: "速度选择器 / 磁流体 / 质谱仪 (第83,85集)", s: "core" }
+          ]},
+          { t: "电磁感应与交变电流", s: "core", sub: "选必二主干", c: [
+            { t: "楞次定律（增反减同/来拒去留）& E=nΔΦ/Δt", s: "core" },
+            { t: "★★★ 单棒切割磁感线（动力学+能量+电量q=ΔΦ/R）", s: "core" },
+            { t: "正弦交变电流有效值 + 理想变压器动态与远距离输电", s: "core" }
+          ]},
+          { t: "⛔ 战略舍弃压轴黑洞", s: "skip", c: [
+            { t: "放缩圆 / 旋转圆 / 磁聚焦临界 (跳第77-82集)", s: "skip" },
+            { t: "复合场几何压轴(第87集) & 双棒含容综合压轴", s: "skip" }
+          ]}
+        ]},
+        { t: "5. 热光原与机械波 (寒假满分包)", s: "core", sub: "★★★ 选必三送分必拿满!", c: [
+          { t: "热学", s: "core", c: [
+            { t: "分子动理论 / 油膜法 / 热力学第一定律 ΔU=Q+W", s: "core" },
+            { t: "理想气体三定律（液柱/活塞/充放气变质量）", s: "core" }
+          ]},
+          { t: "光学与机械波", s: "core", c: [
+            { t: "折射定律 n=sini/sinr & 全反射临界角光路计算", s: "core" },
+            { t: "双缝干涉 Δx=Lλ/d / 机械波波形图与振动图互译", s: "core" }
+          ]},
+          { t: "原子物理", s: "core", c: [
+            { t: "光电效应方程 Ek=hν-W0 / 遏止电压", s: "core" },
+            { t: "氢原子能级跃迁 / 衰变半衰期 / 质量亏损 Δmc²", s: "core" }
+          ]}
+        ]},
+        { t: "6. 力学四大块 (寒假觉醒回炉)", s: "normal", sub: "原有皮毛 · 刷熟基础中档", c: [
+          { t: "运动学与牛顿定律", s: "core", c: [
+            { t: "v-t 图像 / 匀变速推论 / 追及相遇基础", s: "core" },
+            { t: "正交分解 / 整体隔离法 / 斜面连接体", s: "core" }
+          ]},
+          { t: "曲线运动与万有引力", s: "core", c: [
+            { t: "平抛运动分解 / 竖直面圆周临界", s: "core" },
+            { t: "天体高轨低速大周期 / 黄金代换 / 变轨问题", s: "core" }
+          ]},
+          { t: "功与能 & 动量基础", s: "core", c: [
+            { t: "机车启动 / 动能定理多过程 / 机械能守恒", s: "core" },
+            { t: "动量定理冲量 / 弹性与完全非弹性碰撞 / 人船模型", s: "core" },
+            { t: "⛔ 舍弃：多体板块/传送带多过程极端压轴", s: "skip" }
+          ]}
+        ]}
+      ]
+    }
+  },
+  {
+    id: "chem", icon: "🧪", name: "化学", goal: "赋分 78+ (卷面68+)",
+    plan: 23, actual: 17, eta: "约 4 天追平",
+    note: "福建赋分极卷！保基础选择准确率，重仓【选必二物构+选必三有机+原理Kp/电化学/Ksp】，砍掉10h离子图像",
+    tree: {
+      t: "🧪 化学全考点 (卷68+ → 赋分78+)", s: "root", sub: "原规划23% · 实际17% · P25已看未刷题",
+      c: [
+        { t: "1. 必修一 Ch1 基础工具", s: "done", sub: "一化儿 P3–P23 已熟", c: [
+          { t: "物质分类与分散系", s: "done", sub: "P3–P6", c: [
+            { t: "酸性/碱性/两性氧化物判别 & 胶体丁达尔效应", s: "done" },
+            { t: "高中常见混合物成分（水玻璃/漂白粉/王水等）", s: "done" }
+          ]},
+          { t: "离子反应与共存", s: "done", sub: "P7–P9, P12–13", c: [
+            { t: "强弱电解质拆写 & 少量过量（少定多变法）", s: "done" },
+            { t: "离子大量共存四大陷阱（酸碱/沉淀/氧还/双水解）", s: "done" }
+          ]},
+          { t: "氧化还原反应", s: "active", sub: "🔥 明做 C1-b 纯氧还7题验真功", c: [
+            { t: "化合价判断 / 双线桥电子转移 / 氧化剂还原剂", s: "done" },
+            { t: "缺项氧化还原配平（电子守恒+电荷守恒+原子守恒）", s: "active" },
+            { t: "氧化性还原性强弱规律 & 归中歧化规律", s: "done" }
+          ]}
+        ]},
+        { t: "2. 必修一 无机元素与周期律", s: "active", sub: "★★ 抓价态转化网 · 1.4x倍速过", c: [
+          { t: "钠氯与物质的量", s: "active", sub: "🔥 P25完 · 急补题+接P26 → 考C2-b", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=26", c: [
+            { t: "Na / Na2O / Na2O2 性质与计算 (P25✅)", s: "done", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=25" },
+            { t: "Na2CO3 vs NaHCO3 鉴别与互滴图像 (P26🔥)", s: "active", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=26" },
+            { t: "Cl2 性质/实验室制法除杂/次氯酸/漂白液 (P27–29)", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=27" },
+            { t: "物质的量摩尔八卦图 / 溶液配制 / NA陷阱 (P30–35,39,46)", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=30" }
+          ]},
+          { t: "铁三角与元素周期律", s: "core", sub: "P40–43, P49–58 → 考C2-a", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=40", c: [
+            { t: "Fe/Fe2+/Fe3+ 相互转化与检验（KSCN/NaOH现象）", s: "core" },
+            { t: "原子结构 / 周期表位构性推导 / 半径金属性比较", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=49" },
+            { t: "化学键（离子键/共价键/电子式）& 短周期元素推断", s: "core" }
+          ]},
+          { t: "硫与氮核心主干", s: "core", sub: "P61, 63–64, 66–68 (已瘦身)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=61", c: [
+            { t: "SO2 漂白还原性 / 浓硫酸三大特性 / SO4²⁻检验", s: "core" },
+            { t: "NO/NO2 转化 / NH3 喷泉实验与实验室制法 / 铵盐", s: "core" },
+            { t: "⛔ 调研砍枝：跳P45铝老课 / P60,62硫杂项 / P73硅", s: "skip" }
+          ]}
+        ]},
+        { t: "3. 选必二 · 物质结构与晶体", s: "core", sub: "★★★ 福建提分最快金矿 (仅12h)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=152", c: [
+          { t: "原子结构与电离能", s: "core", sub: "P152–P157", c: [
+            { t: "能级排布式 / 价电子轨道表示式（Cr/Cu特例）", s: "core" },
+            { t: "第一电离能反常（ⅡA>ⅢA, ⅤA>ⅥA）与电负性", s: "core" }
+          ]},
+          { t: "分子空间构型与作用力", s: "core", sub: "P161–P169", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=163", c: [
+            { t: "σ键与π键计数 / 键长键能键角比较", s: "core" },
+            { t: "VSEPR 模型 / sp,sp2,sp3 杂化 / 大π键", s: "core" },
+            { t: "分子极性 / 氢键对熔沸点溶解度影响 / 手性碳", s: "core" }
+          ]},
+          { t: "晶体与配合物计算", s: "core", sub: "P170–P177", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=171", c: [
+            { t: "四大晶体类型判别与熔沸点比较规则", s: "core" },
+            { t: "配位键与配合物（配位数/内界外界）", s: "core" },
+            { t: "晶胞均摊法 + 晶体密度计算 ρ=ZM/(NA·V)", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=177" }
+          ]}
+        ]},
+        { t: "4. 选必三 · 有机化学", s: "core", sub: "★★★ 福建必考15分大题 (14.8h)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=179", c: [
+          { t: "命名、烃与卤代烃", s: "core", sub: "P179–P186", c: [
+            { t: "系统命名法 / 质谱红外核磁氢谱定结构", s: "core" },
+            { t: "烯烃加成/加聚 / 苯环定位 / 卤代烃水解与消去", s: "core" }
+          ]},
+          { t: "烃的衍生物与官能团转化", s: "core", sub: "P187–P192", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=187", c: [
+            { t: "醇（催化氧化/消去）/ 酚（酸性/浓溴水/FeCl3）", s: "core" },
+            { t: "醛酮（银镜/新制Cu(OH)2）/ 羧酸酯（酯化/水解）", s: "core" },
+            { t: "胺与酰胺 / 糖类油脂蛋白质生物大分子", s: "core" }
+          ]},
+          { t: "有机推断与高频小题", s: "core", sub: "P193–P198", c: [
+            { t: "反应类型判断 / 碳骨架构建与官能团保护", s: "core" },
+            { t: "含苯环限定条件同分异构体数目 + 共线共面", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=197" }
+          ]}
+        ]},
+        { t: "5. 选必一 · 化学反应原理", s: "core", sub: "★★ 精准剪枝 · 砍10h压轴图", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=89", c: [
+          { t: "热化学与反应速率", s: "core", sub: "P89–91, P93–96", c: [
+            { t: "焓变 ΔH 键能计算 / 盖斯定律 / 燃烧热", s: "core" },
+            { t: "活化能能垒图 / 决速步 / 浓度压强温度催化剂影响", s: "core" }
+          ]},
+          { t: "化学平衡与 Kp 计算", s: "core", sub: "★★★ 必考大题 (P102–107,113)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=104", c: [
+            { t: "平衡标志判定 / 勒夏特列原理与转化率规律", s: "core" },
+            { t: "三段式求平衡常数 Kc 与分压平衡常数 Kp", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=113" }
+          ]},
+          { t: "电化学（原电池+电解池）", s: "core", sub: "★★★ 福建必考 (P140–147,150)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=140", c: [
+            { t: "正负极/阴阳极判定 + 离子交换膜迁移方向", s: "core" },
+            { t: "新情境电极反应式配平（酸/碱/熔融介质）", s: "core" },
+            { t: "电解四大类型 / 金属电化学腐蚀与防护", s: "core" }
+          ]},
+          { t: "水溶液离子平衡核心", s: "core", sub: "P117–129精选", c: [
+            { t: "弱电解质电离 Ka / 水的电离 Kw / 基础 pH", s: "core" },
+            { t: "酸碱中和滴定指示剂与误差 / 盐类水解与三大守恒", s: "core" },
+            { t: "★★★ Ksp 沉淀溶解平衡与化工调 pH 除杂计算 (P129)", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=129" },
+            { t: "⛔ 坚决砍掉：P130–P139 10h分布分数/滴定压轴曲线", s: "skip" }
+          ]}
+        ]},
+        { t: "6. 福建大题套路 (二轮专项)", s: "normal", sub: "化工流程 + 实验制备", c: [
+          { t: "化工流程答题模板", s: "core", c: [
+            { t: "预处理（粉碎/焙烧/酸碱浸出）& 氧化除铁调 pH", s: "core" },
+            { t: "蒸发浓缩冷却结晶 / 趁热过滤 / 冰水洗涤防溶损", s: "core" }
+          ]},
+          { t: "实验制备与滴定测定", s: "core", c: [
+            { t: "防倒吸 / 除杂干燥 / 恒压滴液漏斗 / 控温水浴", s: "core" },
+            { t: "返滴定/氧化还原滴定纯度与产率计算", s: "core" }
+          ]}
+        ]}
+      ]
+    }
+  },
+  {
+    id: "bio", icon: "🧬", name: "生物", goal: "赋分 82+ (卷面75+)",
+    plan: 22, actual: 14, eta: "本周末 2h 追平",
+    note: "0基础逆袭头号主力！重仓代谢+稳态+生态+选必三(占70%分值)，死背课本黑体字原话",
+    tree: {
+      t: "🧬 生物全考点 (卷75+ → 赋分82+)", s: "root", sub: "原规划22% · 实际14% · 停5天今晚必破P12!",
+      c: [
+        { t: "1. 必修一 · 分子与细胞", s: "active", sub: "细胞分子收尾 → 呼吸光合大题", c: [
+          { t: "组成细胞的分子", s: "active", sub: "P4–11完 · 🔥今晚16m破P12!", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=12", c: [
+            { t: "原核真核细胞区别 / 细胞学说 (P4✅)", s: "done" },
+            { t: "水无机盐 / 糖脂质 / 蛋白质 / 核酸 (P6–10✅)", s: "done" },
+            { t: "高倍显微镜使用操作 (P11✅)", s: "done" },
+            { t: "🔥 还原糖/脂肪/蛋白质鉴定实验 (P12 今晚必破!)", s: "active", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=12" }
+          ]},
+          { t: "细胞结构与物质运输", s: "core", sub: "P15–16, P19 → 完结考B1-b!", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=15", c: [
+            { t: "细胞膜流动镶嵌模型与功能 (P15)", s: "core", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=15" },
+            { t: "八大细胞器结构功能 / 分泌蛋白 / 细胞核 (P16)", s: "core", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=16" },
+            { t: "质壁分离 / 自由扩散、协助扩散、主动运输、胞吞胞吐 (P19)", s: "core", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=19" }
+          ]},
+          { t: "酶、ATP、呼吸与光合作用", s: "core", sub: "★★★ 必考大题 (P22–31 · 考B2)", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=22", c: [
+            { t: "酶高效性专一性曲线 + ATP与ADP转化 (P22,24)", s: "core" },
+            { t: "有氧三阶段与无氧呼吸方程式/场所/产气比 (P25)", s: "core" },
+            { t: "光反应与暗反应物质追踪 (C3/C5/NADPH骤变) (P28)", s: "core" },
+            { t: "色素提取分离实验 + 补偿点/饱和点曲线分析 (P29–31)", s: "core", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=30" }
+          ]},
+          { t: "细胞生命历程", s: "core", sub: "P32, P42 · 考B3前半", c: [
+            { t: "有丝分裂各期特征 / 染色体DNA曲线 / 装片制作", s: "core" },
+            { t: "细胞分化全能性 / 衰老特征 / 凋亡与自噬", s: "core" }
+          ]}
+        ]},
+        { t: "2. 必修二 · 遗传与进化", s: "core", sub: "抓基本功 · 弃遗传压轴后两空", c: [
+          { t: "减数分裂与受精作用", s: "core", sub: "P34–38 · 考B3后半", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=34", c: [
+            { t: "精卵形成差异 / 同源联会互换 / 图像与柱状图判别", s: "core" }
+          ]},
+          { t: "遗传两大定律与伴性基础", s: "core", sub: "P45–58精选", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=45", c: [
+            { t: "分离定律与自由组合拆分法 / 亲子代互推", s: "core" },
+            { t: "伴X显隐性判别 & 常规致死/9331基础变形", s: "core" },
+            { t: "⛔ 跳过 P54–55, P61–63 复杂多代系谱/连锁压轴大题", s: "skip" }
+          ]},
+          { t: "DNA分子、表达与变异进化", s: "core", sub: "P64–82精选", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=64", c: [
+            { t: "肺炎链球菌/噬菌体实验 / DNA半保留复制与碱基计算", s: "core" },
+            { t: "转录翻译中心法则 / 表观遗传（甲基化）", s: "core" },
+            { t: "基因突变重组 / 染色体变异单多倍体 / 现代生物进化", s: "normal" }
+          ]}
+        ]},
+        { t: "3. 选必一 · 稳态与调节", s: "core", sub: "★★★ 福建高频核心大题 (P85–107)", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=85", c: [
+          { t: "内环境与神经调节", s: "core", sub: "P85–86, P89–93", c: [
+            { t: "血浆组织液淋巴转化 & 内环境成分判别", s: "core" },
+            { t: "反射弧 / 静息与动作电位曲线(K+外流/Na+内流)", s: "core", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=92" },
+            { t: "突触单向传递 + 电表指针偏转次数方向判断", s: "core" }
+          ]},
+          { t: "体液激素与免疫调节", s: "core", sub: "P95–103", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=95", c: [
+            { t: "甲状腺分级反馈 / 血糖 / 体温 / 水盐调节中枢路径", s: "core" },
+            { t: "体液免疫与细胞免疫全流程 / 二次免疫 / 免疫失调", s: "core" }
+          ]},
+          { t: "植物生命活动调节", s: "core", sub: "P105–107", c: [
+            { t: "生长素极性运输 / 顶端优势 / 五大植物激素协同拮抗", s: "core" }
+          ]}
+        ]},
+        { t: "4. 选必二 · 生物与环境", s: "core", sub: "★★★ 福建送分必拿满! (P109–120)", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=109", c: [
+          { t: "种群与群落", s: "core", sub: "P109–112", c: [
+            { t: "样方法与标记重捕法误差 / J型与S型 K值应用", s: "core" },
+            { t: "种间关系 / 垂直水平结构 / 初生与次生演替", s: "core" }
+          ]},
+          { t: "生态系统三大功能", s: "core", sub: "P114–120", c: [
+            { t: "食物网营养级 / 能量流动同化量去向与传递效率", s: "core" },
+            { t: "碳循环 / 信息传递作用 / 抵抗力与恢复力稳定性", s: "core" }
+          ]}
+        ]},
+        { t: "5. 选必三 · 生物技术与工程", s: "core", sub: "★★★ 福建必考压轴送分大题! (P122–139)", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=122", c: [
+          { t: "发酵工程", s: "core", sub: "P122–124", c: [
+            { t: "果酒果醋腐乳泡菜菌种条件 / 培养基配制与高压灭菌", s: "core" },
+            { t: "平板划线法 vs 稀释涂布平板法计数误差", s: "core" }
+          ]},
+          { t: "细胞与胚胎工程", s: "core", sub: "P127–133", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=133", c: [
+            { t: "植物组培（脱分化再分化）& 体细胞杂交", s: "core" },
+            { t: "★★★ 单克隆抗体制备两次筛选（HAT培养基+抗原抗体）", s: "core" },
+            { t: "核移植克隆 / 体外受精 / 胚胎分割移植", s: "core" }
+          ]},
+          { t: "基因工程与 PCR 专项", s: "core", sub: "★★★ P134–139 福建必考!", url: "https://www.bilibili.com/video/BV1YC4y1o7E3/?p=135", c: [
+            { t: "限制酶双酶切防自连/反接 + DNA连接酶 + 质粒标记基因", s: "core" },
+            { t: "★★★ PCR 引物 5'→3' 方向设计、退火温度与循环数计算", s: "core" },
+            { t: "农杆菌转化法 / 目的基因分子水平与个体水平检测", s: "core" }
+          ]}
+        ]}
+      ]
+    }
+  },
+  {
+    id: "chinese", icon: "📖", name: "语文", goal: "95–100 / 150",
+    plan: 15, actual: 10, eta: "明早 30m 追平",
+    note: "75→95最大捡漏+20分！一轮极简用手头两本书：15m古诗文+周日作文骨架，1.20质检后接套卷",
+    tree: {
+      t: "📖 语文全考点 (75 → 95–100)", s: "root", sub: "原规划15% · 实际10% · 今晚恢复15m",
+      c: [
+        { t: "1. 一轮极简必拿线 (每天15m)", s: "active", sub: "★★★ 零新增教辅 · 用手头两本书", c: [
+          { t: "必背60篇情景默写 (6分)", s: "active", sub: "目标稳拿 5–6 分", c: [
+            { t: "每天翻《高中必背文言文和古诗》背默 1 篇易错字", s: "active" },
+            { t: "重点抓高频篇目：《劝学》《师说》《阿房宫赋》《赤壁赋》等", s: "core" }
+          ]},
+          { t: "课内文言实词与文化常识", s: "active", sub: "顺手扫注释一举两得", c: [
+            { t: "每天背默时顺眼扫 1 篇课内实词/通假/古今异义", s: "active" }
+          ]},
+          { t: "议论文稳保 46+ 专项 (60分)", s: "active", sub: "🔥 周日20m拆骨架+交1提纲", c: [
+            { t: "固定五段三分论点结构（个人/社会/时代 或 是什么/为什么/怎么做）", s: "core" },
+            { t: "从手头《优秀作文》精选 6 个万能人物素材（每个背60字）", s: "core" },
+            { t: "硬性底线：不跑题(段首点关键词) + 写满850字 + 卷面工整", s: "core" }
+          ]}
+        ]},
+        { t: "2. 二轮诊断提分线 (1.20质检后)", s: "normal", sub: "买近5年真题套卷拆块刷", c: [
+          { t: "现代文阅读Ⅰ 信息类 (19分)", s: "core", c: [
+            { t: "3道选择题十大设错陷阱（偷换概念/无中生有/因果倒置）", s: "core" },
+            { t: "简答题分点摘抄+归纳概括模板", s: "normal" }
+          ]},
+          { t: "语言文字运用 (20分)", s: "core", c: [
+            { t: "成语辨析 / 病句修改 / 补写衔接句（看前后照应）", s: "core" }
+          ]},
+          { t: "文言文、古诗与文学类", s: "normal", c: [
+            { t: "文言断句标志词 + 实词直译踩分点", s: "normal" },
+            { t: "古诗情感关键词 & 文学类作用题套话", s: "normal" },
+            { t: "⛔ 暂不死磕：高难文学鉴赏抠满分", s: "skip" }
+          ]}
+        ]}
+      ]
+    }
+  },
+  {
+    id: "english", icon: "🔤", name: "英语", goal: "85–95 / 150",
+    plan: 15, actual: 15, eta: "已同步 · 今晚冲9连",
+    note: "全科最稳压舱石！前30天校内1.5h墨墨不断链，第31天起切入50m词+40m阅读/作文模板变现",
+    tree: {
+      t: "🔤 英语全考点 (目标 85–95)", s: "root", sub: "原规划15% · 实际15% · 🏆 连续8天不断链!",
+      c: [
+        { t: "1. 词汇地基 (Day 1–30 主攻)", s: "active", sub: "★★★ 校内1.5h墨墨绝不断链", c: [
+          { t: "高考 3500 高频核心词", s: "active", sub: "已稳连8天 · 控每日新词防爆池", c: [
+            { t: "拆成校内早 45m + 晚 45m（记忆留存翻倍）", s: "active" },
+            { t: "复习池优先清零，绝不带回家侵占看课时间", s: "done" }
+          ]},
+          { t: "阅读高频熟词僻义与固定搭配", s: "core", c: [
+            { t: "常见动词短语 & 逻辑连接词（however/despite/therefore）", s: "core" }
+          ]}
+        ]},
+        { t: "2. 提分黄金三板斧 (Day 31 切入)", s: "core", sub: "★★★ 50m词 + 40m真题变现", c: [
+          { t: "阅读理解 A/B/C 篇 (37.5分)", s: "core", c: [
+            { t: "A篇应用文细节定位秒杀（必拿满分）", s: "core" },
+            { t: "B/C篇题干定位回原文找同义替换", s: "core" },
+            { t: "⛔ 战略放手：D篇超难科普推理不死磕", s: "skip" }
+          ]},
+          { t: "应用文万能模板 (15分 → 稳11-12+)", s: "core", c: [
+            { t: "背熟邀请信/建议信/活动报道/演讲稿 4 套万能首尾句", s: "core" },
+            { t: "字迹练衡水体圆润清晰（直接+2分印象分）", s: "core" }
+          ]},
+          { t: "七选五逻辑衔接 (12.5分)", s: "core", c: [
+            { t: "代词指代 + 词汇复现 + 段首小标题结构", s: "core" }
+          ]}
+        ]},
+        { t: "3. 二轮稳态补强线", s: "normal", sub: "听力 + 语填 + 读后续写", c: [
+          { t: "听力 (30分) & 语法填空 (15分)", s: "normal", c: [
+            { t: "听力晚间/碎片磨耳 + 预读题干抓转折词", s: "normal" },
+            { t: "语填固定考点：时态语态 / 非谓语 / 定状从 / 词性转换", s: "normal" }
+          ]},
+          { t: "读后续写保底模板 (25分 → 冲17-19)", s: "normal", c: [
+            { t: "背熟 10 句高级情绪动作描写（开心/紧张/感动/升华）", s: "normal" },
+            { t: "两段首句紧扣原文人物+正向积极结尾", s: "normal" }
+          ]},
+          { t: "完形填空 (15分)", s: "normal", c: [
+            { t: "抓情感正负基调 + 上下文原词/近义词复现", s: "normal" }
+          ]}
+        ]}
+      ]
+    }
+  }
+];
+
+// ======================== STATE & INTERACTIVE SVG TREE ENGINE ========================
+let currentSubjIdx = 0;
+let transform = { x: 60, y: 200, k: 1 };
+let isDragging = false, dragStart = { x: 0, y: 0 };
+let selectedId = null, searchHits = new Set();
+
+const STYLE_MAP = {
+  root:   { fill: "#1e3a8a", stroke: "#60a5fa", text: "#ffffff", dash: "" },
+  done:   { fill: "#052e16", stroke: "#22c55e", text: "#bbf7d0", dash: "" },
+  active: { fill: "#431407", stroke: "#f97316", text: "#fed7aa", dash: "" },
+  core:   { fill: "#0c2340", stroke: "#3b82f6", text: "#bfdbfe", dash: "" },
+  normal: { fill: "#1e293b", stroke: "#64748b", text: "#e2e8f0", dash: "" },
+  skip:   { fill: "#18181b", stroke: "#52525b", text: "#a1a1aa", dash: "5,4" }
+};
+const STATUS_CN = {
+  root: "学科总纲", done: "✅ 已完成 / 基础已通", active: "🔥 当前正在攻克",
+  core: "★ 福建高考高性价比必拿重点", normal: "常规中档 / 二轮巩固", skip: "⛔ 战略舍弃（防时间黑洞）"
+};
+
+// Assign IDs and default collapse depth (expand up to depth 2 -> shows 3 levels clearly!)
+function initTree(node, depth = 0, prefix = "n") {
+  node._id = prefix;
+  node._depth = depth;
+  node._collapsed = depth >= 2 && node.c && node.c.length > 0;
+  if (node.c) node.c.forEach((ch, i) => initTree(ch, depth + 1, prefix + "_" + i));
+}
+SUBJECTS.forEach((s, i) => initTree(s.tree, 0, "s" + i));
+
+function measureTextWidth(str, fontSize) {
+  let w = 0;
+  for (const ch of str) w += ch.charCodeAt(0) > 255 ? fontSize : fontSize * 0.56;
+  return w;
+}
+
+function layoutTree(root) {
+  const nodes = [], links = [];
+  const gapX = 48, gapY = 14;
+
+  function calcSize(n) {
+    const titleW = measureTextWidth(n.t, 13);
+    const subW = n.sub ? measureTextWidth(n.sub, 10.5) : 0;
+    const extra = (n.c && n.c.length) ? 26 : 0;
+    n._w = Math.max(130, Math.min(340, Math.max(titleW, subW) + 28 + extra));
+    n._h = n.sub ? 46 : 32;
+    if (n.c && n.c.length && !n._collapsed) {
+      let totalH = 0;
+      n.c.forEach((ch, idx) => {
+        calcSize(ch);
+        totalH += ch._subtreeH + (idx > 0 ? gapY : 0);
+      });
+      n._subtreeH = Math.max(n._h, totalH);
+    } else {
+      n._subtreeH = n._h;
+    }
+  }
+
+  function assignPos(n, x, topY) {
+    n._x = x;
+    n._y = topY + n._subtreeH / 2 - n._h / 2;
+    nodes.push(n);
+    if (n.c && n.c.length && !n._collapsed) {
+      let totalChH = n.c.reduce((acc, ch, i) => acc + ch._subtreeH + (i > 0 ? gapY : 0), 0);
+      let curY = topY + (n._subtreeH - totalChH) / 2;
+      const nextX = x + n._w + gapX;
+      n.c.forEach(ch => {
+        assignPos(ch, nextX, curY);
+        links.push({ src: n, dst: ch });
+        curY += ch._subtreeH + gapY;
+      });
+    }
+  }
+
+  calcSize(root);
+  assignPos(root, 0, 0);
+  return { nodes, links };
+}
+
+function renderTabs() {
+  const el = document.getElementById("tabs");
+  el.innerHTML = SUBJECTS.map((s, i) => {
+    const diff = s.actual - s.plan;
+    const diffStr = diff >= 0 ? `同步` : `${diff}%`;
+    const cls = diff >= 0 ? "sync" : "lag";
+    return `<button class="tab ${i === currentSubjIdx ? "active" : ""}" onclick="switchSubject(${i})">
+      <span>${s.icon} ${s.name}</span>
+      <span class="pct">${s.actual}% <b class="${cls}">${diffStr}</b></span>
+    </button>`;
+  }).join("");
+}
+
+function renderSubbar() {
+  const s = SUBJECTS[currentSubjIdx];
+  const diff = s.actual - s.plan;
+  const actColor = diff >= 0 ? "#10b981" : (diff >= -5 ? "#f59e0b" : "#ef4444");
+  const diffBadge = diff >= 0 ? `<b style="color:#6ee7b7">同步 ±0%</b>` : `<b style="color:#fca5a5">落后 ${diff}%</b>`;
+  document.getElementById("subbarInfo").innerHTML = `
+    <span style="color:#f8fafc;font-weight:700">${s.icon} ${s.name}（目标 ${s.goal}）</span>
+    <span class="mini-bars">
+      原规划 ${s.plan}% <span class="mini-track"><span class="mini-fill-plan" style="width:${s.plan}%"></span></span>
+      实际 ${s.actual}% <span class="mini-track"><span class="mini-fill-act" style="width:${s.actual}%;background:${actColor}"></span></span>
+      ${diffBadge} · <b style="color:#fde68a">${s.eta}</b>
+    </span>
+    <span style="color:#94a3b8">${s.note}</span>
+  `;
+}
+
+function renderMindmap() {
+  const subj = SUBJECTS[currentSubjIdx];
+  const { nodes, links } = layoutTree(subj.tree);
+  const vp = document.getElementById("viewport");
+  let html = "";
+
+  // Links (smooth cubic bezier)
+  for (const lk of links) {
+    const x1 = lk.src._x + lk.src._w;
+    const y1 = lk.src._y + lk.src._h / 2;
+    const x2 = lk.dst._x;
+    const y2 = lk.dst._y + lk.dst._h / 2;
+    const mx = (x1 + x2) / 2;
+    const st = STYLE_MAP[lk.dst.s] || STYLE_MAP.normal;
+    html += `<path class="link" d="M${x1},${y1} C${mx},${y1} ${mx},${y2} ${x2},${y2}" stroke="${st.stroke}" ${st.dash ? `stroke-dasharray="${st.dash}"` : ""}/>`;
+  }
+
+  // Nodes
+  for (const n of nodes) {
+    const st = STYLE_MAP[n.s] || STYLE_MAP.normal;
+    const hasCh = n.c && n.c.length > 0;
+    const hl = searchHits.has(n._id) ? "highlight" : "";
+    const titleY = n.sub ? 19 : 20.5;
+    html += `<g class="node-g ${hl}" data-id="${n._id}" transform="translate(${n._x},${n._y})">
+      <rect class="node-rect" width="${n._w}" height="${n._h}" fill="${st.fill}" stroke="${st.stroke}" ${st.dash ? `stroke-dasharray="${st.dash}"` : ""}/>
+      <text class="node-title" x="12" y="${titleY}" fill="${st.text}">${escHtml(n.t)}</text>
+      ${n.sub ? `<text class="node-sub" x="12" y="36" fill="${st.text}">${escHtml(n.sub)}</text>` : ""}
+      ${hasCh ? `
+        <g class="toggle-pill" transform="translate(${n._w - 22},${n._h / 2 - 9})">
+          <rect width="18" height="18" rx="9" fill="#0f172a" stroke="${st.stroke}" stroke-width="1.2"/>
+          <text x="9" y="13" text-anchor="middle" font-size="11" font-weight="700" fill="${st.text}">${n._collapsed ? "+" + n.c.length : "−"}</text>
+        </g>` : ""}
+    </g>`;
+  }
+
+  vp.innerHTML = html;
+  applyTransform();
+
+  vp.querySelectorAll(".node-g").forEach(g => {
+    g.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const id = g.getAttribute("data-id");
+      const node = findNodeById(subj.tree, id);
+      if (!node) return;
+      if (node.c && node.c.length > 0) {
+        node._collapsed = !node._collapsed;
+        renderMindmap();
+      }
+      showInspector(node);
+    });
+  });
+}
+
+function escHtml(s) {
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+
+function findNodeById(root, id) {
+  if (root._id === id) return root;
+  if (root.c) for (const ch of root.c) { const r = findNodeById(ch, id); if (r) return r; }
+  return null;
+}
+
+function applyTransform() {
+  document.getElementById("viewport").setAttribute("transform", `translate(${transform.x},${transform.y}) scale(${transform.k})`);
+}
+
+function fitView() {
+  const stage = document.getElementById("stage");
+  const W = stage.clientWidth, H = stage.clientHeight;
+  const subj = SUBJECTS[currentSubjIdx];
+  const { nodes } = layoutTree(subj.tree);
+  let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+  for (const n of nodes) {
+    minX = Math.min(minX, n._x); maxX = Math.max(maxX, n._x + n._w);
+    minY = Math.min(minY, n._y); maxY = Math.max(maxY, n._y + n._h);
+  }
+  const bw = Math.max(100, maxX - minX), bh = Math.max(100, maxY - minY);
+  const pad = 42;
+  const k = Math.min(1.15, Math.max(0.28, Math.min((W - pad * 2) / bw, (H - pad * 2) / bh)));
+  transform.k = k;
+  transform.x = (W - bw * k) / 2 - minX * k;
+  transform.y = (H - bh * k) / 2 - minY * k;
+  applyTransform();
+}
+
+function expandToDepth(maxD) {
+  function walk(n) {
+    if (n.c && n.c.length) {
+      n._collapsed = n._depth >= maxD;
+      n.c.forEach(walk);
+    }
+  }
+  walk(SUBJECTS[currentSubjIdx].tree);
+  renderMindmap();
+  fitView();
+}
+
+function switchSubject(idx) {
+  currentSubjIdx = idx;
+  searchHits.clear();
+  closeInspector();
+  renderTabs();
+  renderSubbar();
+  renderMindmap();
+  fitView();
+}
+
+function showInspector(node) {
+  document.getElementById("inspTitle").textContent = node.t;
+  const childCnt = node.c ? node.c.length : 0;
+  document.getElementById("inspMeta").innerHTML = `
+    <div><b>状态：</b>${STATUS_CN[node.s] || ""}</div>
+    ${node.sub ? `<div><b>说明：</b>${escHtml(node.sub)}</div>` : ""}
+    ${childCnt ? `<div><b>下级考点：</b>共 ${childCnt} 项（点击节点可展开/收起）</div>` : `<div><b>层级：</b>最细高考考点叶子节点</div>`}
+  `;
+  document.getElementById("inspAction").innerHTML = node.url
+    ? `<a class="insp-link" href="${node.url}" target="_blank" rel="noopener">🎬 直达对应 B 站网课</a>`
+    : "";
+  document.getElementById("inspector").classList.add("show");
+}
+function closeInspector() { document.getElementById("inspector").classList.remove("show"); }
+
+function toggleModal(show) {
+  const m = document.getElementById("dashModal");
+  if (show) {
+    document.getElementById("dashBody").innerHTML = SUBJECTS.map(s => {
+      const diff = s.actual - s.plan;
+      const bCls = diff >= 0 ? "b-ok" : (diff >= -5 ? "b-warn" : "b-lag");
+      const bTxt = diff >= 0 ? `同步 ±0%` : `落后 ${diff}%`;
+      const actColor = diff >= 0 ? "#10b981" : (diff >= -5 ? "#f59e0b" : "#ef4444");
+      return `<div class="dash-row">
+        <div><b style="font-size:15px">${s.icon} ${s.name}</b><div style="font-size:11px;color:#94a3b8">${s.goal}</div></div>
+        <div class="bar-stack">
+          <div class="bar-line"><span style="width:42px">原规划</span><div class="bar-bg"><div style="width:${s.plan}%;height:100%;background:linear-gradient(90deg,#38bdf8,#818cf8)"></div></div><span style="width:32px;color:#7dd3fc;font-weight:700">${s.plan}%</span></div>
+          <div class="bar-line"><span style="width:42px">实际做</span><div class="bar-bg"><div style="width:${s.actual}%;height:100%;background:${actColor}"></div></div><span style="width:32px;color:#f8fafc;font-weight:700">${s.actual}%</span></div>
+        </div>
+        <div class="badge ${bCls}">${bTxt}</div>
+        <div style="font-size:12px"><div style="color:#94a3b8;font-size:10.5px">预计追平</div><b style="color:${diff>=0?'#6ee7b7':'#fde68a'}">${s.eta}</b></div>
+      </div>`;
+    }).join("");
+  }
+  m.classList.toggle("show", show);
+}
+
+// Search & focus node
+document.getElementById("searchInput").addEventListener("keydown", (e) => {
+  if (e.key !== "Enter") return;
+  const q = e.target.value.trim().toLowerCase();
+  searchHits.clear();
+  if (!q) { renderMindmap(); return; }
+  const root = SUBJECTS[currentSubjIdx].tree;
+  let firstHit = null;
+  function dfs(n) {
+    let matchedChild = false;
+    const selfMatch = (n.t + " " + (n.sub || "")).toLowerCase().includes(q);
+    if (selfMatch) { searchHits.add(n._id); if (!firstHit) firstHit = n; }
+    if (n.c) {
+      for (const ch of n.c) if (dfs(ch)) matchedChild = true;
+      if (matchedChild) n._collapsed = false;
+    }
+    return selfMatch || matchedChild;
+  }
+  dfs(root);
+  renderMindmap();
+  if (firstHit) {
+    const stage = document.getElementById("stage");
+    transform.k = 1.0;
+    transform.x = stage.clientWidth / 2 - (firstHit._x + firstHit._w / 2);
+    transform.y = stage.clientHeight / 2 - (firstHit._y + firstHit._h / 2);
+    applyTransform();
+    showInspector(firstHit);
+  }
+});
+
+// Pan & Zoom interactions
+const stageEl = document.getElementById("stage");
+stageEl.addEventListener("mousedown", (e) => {
+  if (e.button !== 0) return;
+  isDragging = true; stageEl.classList.add("dragging");
+  dragStart = { x: e.clientX - transform.x, y: e.clientY - transform.y };
+});
+window.addEventListener("mousemove", (e) => {
+  if (!isDragging) return;
+  transform.x = e.clientX - dragStart.x;
+  transform.y = e.clientY - dragStart.y;
+  applyTransform();
+});
+window.addEventListener("mouseup", () => { isDragging = false; stageEl.classList.remove("dragging"); });
+stageEl.addEventListener("click", () => closeInspector());
+stageEl.addEventListener("wheel", (e) => {
+  e.preventDefault();
+  const rect = stageEl.getBoundingClientRect();
+  const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+  const factor = e.deltaY < 0 ? 1.12 : 0.89;
+  const nextK = Math.min(2.4, Math.max(0.22, transform.k * factor));
+  transform.x = mx - (mx - transform.x) * (nextK / transform.k);
+  transform.y = my - (my - transform.y) * (nextK / transform.k);
+  transform.k = nextK;
+  applyTransform();
+}, { passive: false });
+window.addEventListener("resize", () => fitView());
+
+// Boot
+renderTabs();
+renderSubbar();
+renderMindmap();
+fitView();
+</script>
+</body>
+</html>

@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 660" width="100%" role="img" aria-label="2027福建高考六科双轨进度仪表盘">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#162033"/>
+      <stop offset="100%" stop-color="#1a253a"/>
+    </linearGradient>
+    <linearGradient id="planGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="okGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="warnGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#fbbf24"/>
+    </linearGradient>
+    <linearGradient id="lagGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#fb7185"/>
+    </linearGradient>
+    <style>
+      text { font-family: "Microsoft YaHei", "PingFang SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .h-title { font-size: 19px; font-weight: 700; fill: #f8fafc; }
+      .h-sub { font-size: 12px; fill: #94a3b8; }
+      .pill-txt { font-size: 11.5px; font-weight: 600; }
+      .subj-name { font-size: 15px; font-weight: 700; fill: #f1f5f9; }
+      .subj-goal { font-size: 11px; fill: #94a3b8; }
+      .track-lbl { font-size: 11px; fill: #94a3b8; font-weight: 600; }
+      .pct-plan { font-size: 11.5px; fill: #7dd3fc; font-weight: 700; }
+      .pct-act { font-size: 11.5px; fill: #f8fafc; font-weight: 700; }
+      .desc { font-size: 11px; fill: #cbd5e1; }
+      .eta-lbl { font-size: 10.5px; fill: #94a3b8; }
+      .eta-val { font-size: 12px; font-weight: 700; fill: #fde68a; }
+      .eta-ok { font-size: 12px; font-weight: 700; fill: #6ee7b7; }
+      .legend { font-size: 11px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0" y="0" width="920" height="660" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Header -->
+  <text x="26" y="36" class="h-title">2027 福建高考 · 六科一轮主干双轨进度看板</text>
+  <text x="26" y="57" class="h-sub">更新：2026-12-26 (周六) · Day 9 / 60 · 全科均值：原规划 23.2% vs 实际 18.8%（总偏差 -4.4%）</text>
+
+  <!-- Top Right Countdown Pills -->
+  <rect x="572" y="18" width="102" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="623" y="36" text-anchor="middle" class="pill-txt" fill="#fca5a5">质检 25 天</text>
+
+  <rect x="684" y="18" width="102" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="735" y="36" text-anchor="middle" class="pill-txt" fill="#93c5fd">寒假 34 天</text>
+
+  <rect x="796" y="18" width="102" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
+  <text x="847" y="36" text-anchor="middle" class="pill-txt" fill="#86efac">高考 163 天</text>
+
+  <!-- Legend Bar -->
+  <rect x="26" y="72" width="868" height="28" rx="8" fill="#0f172a" stroke="#1e293b"/>
+  <rect x="42" y="82" width="18" height="8" rx="4" fill="url(#planGrad)"/>
+  <text x="66" y="90" class="legend">上轨：原规划应达进度</text>
+
+  <rect x="206" y="82" width="18" height="8" rx="4" fill="url(#okGrad)"/>
+  <text x="230" y="90" class="legend">下轨(绿)：同步/超前</text>
+
+  <rect x="358" y="82" width="18" height="8" rx="4" fill="url(#warnGrad)"/>
+  <text x="382" y="90" class="legend">下轨(橙)：微落后 (≤5%)</text>
+
+  <rect x="530" y="82" width="18" height="8" rx="4" fill="url(#lagGrad)"/>
+  <text x="554" y="90" class="legend">下轨(红)：明显落后 (&gt;5% 需优先追赶)</text>
+
+  <line x1="782" y1="79" x2="782" y2="93" stroke="#38bdf8" stroke-width="2" stroke-dasharray="2,2"/>
+  <text x="790" y="90" class="legend">规划基准线</text>
+
+  <!-- Row 1: 数学 -->
+  <rect x="26" y="112" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
+
+  <!-- Left Subject Info -->
+  <text x="42" y="140" class="subj-name">数学</text>
+  <text x="42" y="160" class="subj-goal">目标：105–110 / 150</text>
+
+  <!-- Track Labels -->
+  <text x="156" y="136" class="track-lbl">原规划</text>
+  <text x="156" y="156" class="track-lbl">实际做</text>
+
+  <!-- Track 1: Planned -->
+  <rect x="196" y="127" width="408" height="10" rx="5" fill="#0f172a"/>
+  <rect x="196" y="127" width="196" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="136" class="pct-plan">48%</text>
+
+  <!-- Track 2: Actual -->
+  <rect x="196" y="147" width="408" height="12" rx="6" fill="#0f172a"/>
+  <rect x="196" y="147" width="188" height="12" rx="6" fill="url(#warnGrad)"/>
+  <text x="614" y="157" class="pct-act">46%</text>
+
+  <!-- Vertical Baseline Marker showing exact gap -->
+  <line x1="392" y1="125" x2="392" y2="162" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+
+  <!-- Bottom Status Note -->
+  <text x="156" y="176" class="desc">解三角形模块1–2全清，仅差P81–82</text>
+
+  <!-- Right Column: Diff Badge & Catch-up ETA -->
+  <rect x="656" y="125" width="86" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+  <text x="699" y="141" text-anchor="middle" class="pill-txt" fill="#fcd34d">落后 -2%</text>
+
+  <text x="756" y="135" class="eta-lbl">预计追平</text>
+  <text x="756" y="154" class="eta-val">今晚 1h 追平</text>
+
+  <!-- Row 2: 物理 -->
+  <rect x="26" y="196" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
+
+  <!-- Left Subject Info -->
+  <text x="42" y="224" class="subj-name">物理</text>
+  <text x="42" y="244" class="subj-goal">目标：68–72 / 100</text>
+
+  <!-- Track Labels -->
+  <text x="156" y="220" class="track-lbl">原规划</text>
+  <text x="156" y="240" class="track-lbl">实际做</text>
+
+  <!-- Track 1: Planned -->
+  <rect x="196" y="211" width="408" height="10" rx="5" fill="#0f172a"/>
+  <rect x="196" y="211" width="65" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="220" class="pct-plan">16%</text>
+
+  <!-- Track 2: Actual -->
+  <rect x="196" y="231" width="408" height="12" rx="6" fill="#0f172a"/>
+  <rect x="196" y="231" width="45" height="12" rx="6" fill="url(#warnGrad)"/>
+  <text x="614" y="241" class="pct-act">11%</text>
+
+  <!-- Vertical Baseline Marker showing exact gap -->
+  <line x1="261" y1="209" x2="261" y2="246" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+
+  <!-- Bottom Status Note -->
+  <text x="156" y="260" class="desc">静电场第1,3,7集已看，缺觉醒刷题</text>
+
+  <!-- Right Column: Diff Badge & Catch-up ETA -->
+  <rect x="656" y="209" width="86" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+  <text x="699" y="225" text-anchor="middle" class="pill-txt" fill="#fcd34d">落后 -5%</text>
+
+  <text x="756" y="219" class="eta-lbl">预计追平</text>
+  <text x="756" y="238" class="eta-val">本周末 3.5h 追平</text>
+
+  <!-- Row 3: 化学 -->
+  <rect x="26" y="280" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
+
+  <!-- Left Subject Info -->
+  <text x="42" y="308" class="subj-name">化学</text>
+  <text x="42" y="328" class="subj-goal">目标：赋分 78+ (卷68+)</text>
+
+  <!-- Track Labels -->
+  <text x="156" y="304" class="track-lbl">原规划</text>
+  <text x="156" y="324" class="track-lbl">实际做</text>
+
+  <!-- Track 1: Planned -->
+  <rect x="196" y="295" width="408" height="10" rx="5" fill="#0f172a"/>
+  <rect x="196" y="295" width="94" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="304" class="pct-plan">23%</text>
+
+  <!-- Track 2: Actual -->
+  <rect x="196" y="315" width="408" height="12" rx="6" fill="#0f172a"/>
+  <rect x="196" y="315" width="69" height="12" rx="6" fill="url(#lagGrad)"/>
+  <text x="614" y="325" class="pct-act">17%</text>
+
+  <!-- Vertical Baseline Marker showing exact gap -->
+  <line x1="290" y1="293" x2="290" y2="330" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+
+  <!-- Bottom Status Note -->
+  <text x="156" y="344" class="desc">P25已看未刷题，待接P26碳酸钠</text>
+
+  <!-- Right Column: Diff Badge & Catch-up ETA -->
+  <rect x="656" y="293" width="86" height="24" rx="12" fill="#450a0a" stroke="#ef4444" stroke-width="1"/>
+  <text x="699" y="309" text-anchor="middle" class="pill-txt" fill="#fca5a5">落后 -6%</text>
+
+  <text x="756" y="303" class="eta-lbl">预计追平</text>
+  <text x="756" y="322" class="eta-val">约 4 天追平</text>
+
+  <!-- Row 4: 生物 -->
+  <rect x="26" y="364" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
+
+  <!-- Left Subject Info -->
+  <text x="42" y="392" class="subj-name">生物</text>
+  <text x="42" y="412" class="subj-goal">目标：赋分 82+ (卷75+)</text>
+
+  <!-- Track Labels -->
+  <text x="156" y="388" class="track-lbl">原规划</text>
+  <text x="156" y="408" class="track-lbl">实际做</text>
+
+  <!-- Track 1: Planned -->
+  <rect x="196" y="379" width="408" height="10" rx="5" fill="#0f172a"/>
+  <rect x="196" y="379" width="90" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="388" class="pct-plan">22%</text>
+
+  <!-- Track 2: Actual -->
+  <rect x="196" y="399" width="408" height="12" rx="6" fill="#0f172a"/>
+  <rect x="196" y="399" width="57" height="12" rx="6" fill="url(#lagGrad)"/>
+  <text x="614" y="409" class="pct-act">14%</text>
+
+  <!-- Vertical Baseline Marker showing exact gap -->
+  <line x1="286" y1="377" x2="286" y2="414" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+
+  <!-- Bottom Status Note -->
+  <text x="156" y="428" class="desc">停滞5天在P11，待破P12+细胞结构</text>
+
+  <!-- Right Column: Diff Badge & Catch-up ETA -->
+  <rect x="656" y="377" width="86" height="24" rx="12" fill="#450a0a" stroke="#ef4444" stroke-width="1"/>
+  <text x="699" y="393" text-anchor="middle" class="pill-txt" fill="#fca5a5">落后 -8%</text>
+
+  <text x="756" y="387" class="eta-lbl">预计追平</text>
+  <text x="756" y="406" class="eta-val">本周末 2h 追平</text>
+
+  <!-- Row 5: 语文 -->
+  <rect x="26" y="448" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
+
+  <!-- Left Subject Info -->
+  <text x="42" y="476" class="subj-name">语文</text>
+  <text x="42" y="496" class="subj-goal">目标：95–100 / 150</text>
+
+  <!-- Track Labels -->
+  <text x="156" y="472" class="track-lbl">原规划</text>
+  <text x="156" y="492" class="track-lbl">实际做</text>
+
+  <!-- Track 1: Planned -->
+  <rect x="196" y="463" width="408" height="10" rx="5" fill="#0f172a"/>
+  <rect x="196" y="463" width="61" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="472" class="pct-plan">15%</text>
+
+  <!-- Track 2: Actual -->
+  <rect x="196" y="483" width="408" height="12" rx="6" fill="#0f172a"/>
+  <rect x="196" y="483" width="41" height="12" rx="6" fill="url(#warnGrad)"/>
+  <text x="614" y="493" class="pct-act">10%</text>
+
+  <!-- Vertical Baseline Marker showing exact gap -->
+  <line x1="257" y1="461" x2="257" y2="498" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+
+  <!-- Bottom Status Note -->
+  <text x="156" y="512" class="desc">古诗文15m中断4天，待交周日提纲</text>
+
+  <!-- Right Column: Diff Badge & Catch-up ETA -->
+  <rect x="656" y="461" width="86" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+  <text x="699" y="477" text-anchor="middle" class="pill-txt" fill="#fcd34d">落后 -5%</text>
+
+  <text x="756" y="471" class="eta-lbl">预计追平</text>
+  <text x="756" y="490" class="eta-val">明早 30m 追平</text>
+
+  <!-- Row 6: 英语 -->
+  <rect x="26" y="532" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
+
+  <!-- Left Subject Info -->
+  <text x="42" y="560" class="subj-name">英语</text>
+  <text x="42" y="580" class="subj-goal">目标：85–95 / 150</text>
+
+  <!-- Track Labels -->
+  <text x="156" y="556" class="track-lbl">原规划</text>
+  <text x="156" y="576" class="track-lbl">实际做</text>
+
+  <!-- Track 1: Planned -->
+  <rect x="196" y="547" width="408" height="10" rx="5" fill="#0f172a"/>
+  <rect x="196" y="547" width="61" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="556" class="pct-plan">15%</text>
+
+  <!-- Track 2: Actual -->
+  <rect x="196" y="567" width="408" height="12" rx="6" fill="#0f172a"/>
+  <rect x="196" y="567" width="61" height="12" rx="6" fill="url(#okGrad)"/>
+  <text x="614" y="577" class="pct-act">15%</text>
+
+  <!-- Vertical Baseline Marker showing exact gap -->
+  <line x1="257" y1="545" x2="257" y2="582" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+
+  <!-- Bottom Status Note -->
+  <text x="156" y="596" class="desc">墨墨滚词连续8天不断链，全科最稳</text>
+
+  <!-- Right Column: Diff Badge & Catch-up ETA -->
+  <rect x="656" y="545" width="86" height="24" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="699" y="561" text-anchor="middle" class="pill-txt" fill="#6ee7b7">同步 ±0%</text>
+
+  <text x="756" y="555" class="eta-lbl">预计追平</text>
+  <text x="756" y="574" class="eta-ok">已同步 · 今晚冲9连</text>
+
+  <!-- Footer -->
+  <text x="26" y="642" class="h-sub">⚡ 提示：打开仓库内 docs/index.html 可全屏拖拽、滚轮缩放查看 4 级精细六科高考脑图（离线秒开，告别滚轮一点点滑）</text>
+</svg>

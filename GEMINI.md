@@ -56,5 +56,6 @@
 ## 三、GitHub 跨设备全自动同步协议（免用户记忆口令）
 本工作区绑定用户的 **GitHub 私有仓库**（`https://github.com/wei2937/study.git`），用于出租屋笔记本与家里台式机无缝切换：
 - **新开对话自动拉取**：每当在新对话中收到用户的第一条消息时（无论用户有没有主动提“同步”），先静默执行一次 `git pull`，再读取 `progress.md` 和 `daily_log.md`，确保拿到的是另一台电脑刚保存的最新进度。
-- **打卡/调计划后自动保存推送**：每当完成每日晚间打卡、更新计划或试卷状态后，**无需等待用户提醒**，主动更新 `progress.md`、`daily_log.md`、**`roadmap_mindmap.md`（实时点亮/切换对应科目思维导图节点的完成状态与进度条！）** 与 `README.md`，并自动执行 `git add .`、`git commit -m "Day X 打卡与次日计划"`、`git push`，完成后在回复末尾告知用户 `✅ 已自动同步到 GitHub，可放心关机`。
+- **打卡/调计划后自动保存推送**：每当完成每日晚间打卡、更新计划或试卷状态后，**无需等待用户提醒**，主动更新 `progress.md`、`daily_log.md`、`scripts/update_dashboard.py`（并运行重新生成双轨进度 SVG `assets/progress_dashboard.svg`）、`docs/index.html`（同步交互脑图进度与节点状态）、`roadmap_mindmap.md` 与 `README.md`，并自动执行 `git add .`、`git commit -m "Day X 打卡与次日计划"`、`git push`，完成后在回复末尾告知用户 `✅ 已自动同步到 GitHub，可放心关机`。
+- **汇报课名铁律**：以后核对进度与派发网课任务时，**必须写全具体课程名称（不能只写 `P81`/`P26` 编号）**，让学生一眼对上号。
 - **手动触发兼容**：如果用户临时说“同步一下 / 保存一下”，立即执行对应的 `git pull` 或 `git add/commit/push`。
