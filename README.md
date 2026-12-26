@@ -9,7 +9,7 @@
 ![Target](https://img.shields.io/badge/目标-520--535分%20冲刺一本-16a34a?style=for-the-badge)
 ![Phase](https://img.shields.io/badge/当前阶段-60天一轮夯基%20·%20Day%209-ea580c?style=for-the-badge)
 
-[🗺️ 交互式全屏4级脑图](./docs/index.html) · [📋 60天总计划](./60day_plan.md) · [🔍 福建真题ROI与舍弃](./fujian_exam_roi.md) · [🎬 网课直达链接库](./courses_catalog.md) · [📑 试卷实审索引](./papers_index.md) · [📊 进度看板](./progress.md) · [📝 每日日志](./daily_log.md)
+[🗺️ 交互式六科考点脑图](https://wei2937.github.io/study/) · [📋 60天总计划](./60day_plan.md) · [🔍 福建真题ROI与舍弃](./fujian_exam_roi.md) · [🎬 网课直达链接库](./courses_catalog.md) · [📑 试卷实审索引](./papers_index.md) · [📊 进度看板](./progress.md) · [📝 每日日志](./daily_log.md)
 
 </div>
 
@@ -32,14 +32,13 @@
 
 ---
 
-## 🗺️ 全屏交互式 4 级精细高考脑图（告别上下滑滚轮！）
+## 🗺️ 六科考点脑图
 
-> 静态 Mermaid 图在网页里既放不下细考点、又必须用滚轮一点点向下翻。现已全面升级为 **零依赖离线全屏交互式脑图 [`docs/index.html`](./docs/index.html)**：
-> - **怎么打开**：在本地仓库直接双击打开 **`docs/index.html`**（浏览器 0.1 秒满屏秒开，无需联网/代理，笔记本与台式机自动同步）；
-> - **核心体验**：顶部 **6 科标签页一键秒切** · **鼠标滚轮自由缩放 + 左键拖拽平移** · **1级 / 2级 / 3级 / 全展开一键控深度** · **细化到 4 级福建高考真考点 + B 站网课直达点击 + 搜索定位高亮 + 战略舍弃标记**！
+- **在线打开**：[2027 福建高考 · 六科考点交互脑图](https://wei2937.github.io/study/)
+- **本地打开**：`docs/index.html`
 
 <details>
-<summary><b>⚡ 手机端快速文字大纲（点击展开六科核心主干速查）</b></summary>
+<summary><b>六科核心主干文字速览</b></summary>
 
 - **📐 数学**：✅ 前期基础 & 三角恒等变换 → 🔥 解三角形(P81-82) → ★ 数列(P149-158) → ★ 立几与空间向量(19集) → ★ 解析几何抓第1问 → ★ 概率统计 & 导数第1问 *(⛔ 舍弃导数/圆锥/19题压轴后两问)*
 - **⚡ 物理**：🔥 静电场(第1/3/7集完，接第8/10集) → ★ 恒定电流 → ★★★ **电学实验重仓(55-65集)** → ★ 磁场单边界 + 电磁感应单棒/变压器 → ★★★ 寒假回炉热光原与力学基础 *(⛔ 舍弃放缩圆/复合场/双棒压轴)*
@@ -66,8 +65,8 @@
 
 | 文件 | 用途 | 你什么时候看它？ |
 | :--- | :--- | :--- |
-| [**`docs/index.html`**](./docs/index.html) | **🗺️ 全屏交互式 4 级精细高考脑图（离线秒开、缩放拖拽）** | 查看细分考点、点击跳转 B 站网课、俯瞰全局进度 |
-| [**`assets/progress_dashboard.svg`**](./assets/progress_dashboard.svg) | **📊 六科双轨进度仪表盘（原规划 vs 实际 + 追平时间）** | 一眼看清哪科落后、需要多久追平（脚本自动更新） |
+| [**`docs/index.html`**](https://wei2937.github.io/study/) | 六科考点交互脑图（在线 / 本地双击打开） | 查细分考点、跳转网课、核对进度 |
+| [**`assets/progress_dashboard.svg`**](./assets/progress_dashboard.svg) | 六科双轨进度仪表盘（原规划 vs 实际） | 查看各科进度偏差与追平预估 |
 | [**`progress.md`**](./progress.md) | 实时进度明细、第 1 批 12 份试卷成绩追踪与待办里程碑 | 每次同步后核对各科细节 |
 | [**`daily_log.md`**](./daily_log.md) | 每日晚间打卡、复盘与次日三档任务归档 | 回顾每天真实推进的脚印 |
 | [**`fujian_exam_roi.md`**](./fujian_exam_roi.md) | 2024–2026 福建真题 + 质检 + 知乎/B站交集 ROI 舍弃清单 | 遇到超难题怀疑要不要死磕时看 |

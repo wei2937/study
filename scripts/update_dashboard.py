@@ -193,7 +193,7 @@ def build_svg() -> str:
     fy = header_h + len(SUBJECTS) * row_h + 26
     parts.append(f'''
   <!-- Footer -->
-  <text x="26" y="{fy}" class="h-sub">⚡ 提示：打开仓库内 docs/index.html 可全屏拖拽、滚轮缩放查看 4 级精细六科高考脑图（离线秒开，告别滚轮一点点滑）</text>
+  <text x="26" y="{fy}" class="h-sub">2027 福建新高考（物理类）一轮进度追踪 · 目标 520–535</text>
 </svg>
 ''')
     return "".join(parts)
