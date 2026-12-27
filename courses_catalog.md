@@ -238,7 +238,7 @@
 ## 三、生物：一生儿全集（`BV1YC4y1o7E3`，全套辞典/实验 + 福建高频必考题型课，零偏移）
 
 - P4–P11 | 走进细胞 ~ 核酸 + 显微镜实验【✅已完结】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=11
-- P12 (20.6m) | 分子】9物质鉴定【实验】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=12
+- P12 (20.6m) | 分子】9物质鉴定【实验】【✅已看】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=12
 - P13 (25m) | 分子】10蛋白质计算【考点】中档【以题带课：刷蛋白质分子量计算卡壳时看】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=13
 - P15 (16.7m) | 细胞】1细胞膜【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=15
 - P16 (33.4m) | 细胞】2细胞器核【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=16
@@ -333,7 +333,7 @@
 - 第1集 (47.2m) | 1.电荷量、元电荷、电荷守恒【✅已看】 | https://www.bilibili.com/video/BV1eZ4y1h7wi/
 - 第3集 (44.6m) | 3.库仑定律【✅已看】 | https://www.bilibili.com/video/BV1Xr4y1t7Xg/
 - 第4集 (47.3m) | 4.库仑力平衡问题【以题带课：刷觉醒卡受力分解/整体法时再1.5x补】 | https://www.bilibili.com/video/BV1VF411773F/
-- 第5集 (17.9m) | 5.三点电荷平衡问题【补回必看：两同夹异·两大夹小·近小远大】 | https://www.bilibili.com/video/BV14U4y1m7vd/
+- 第5集 (17.9m) | 5.三点电荷平衡问题【补回必看：两同夹异·两大夹小·近小远大】【✅已看】 | https://www.bilibili.com/video/BV14U4y1m7vd/
 - 第7集 (26.2m) | 7.电场和电场强度【✅已看】 | https://www.bilibili.com/video/BV1hr4y1b786/
 - 第8集 (35.2m) | 8.点电荷电场与场强叠加 | https://www.bilibili.com/video/BV1WY4y1t7V6/
 - 第10集 (35m) | 10.电场线与匀强电场 | https://www.bilibili.com/video/BV1E54y1Z76S/
@@ -425,3 +425,20 @@
 - 原子物理：光电效应(https://www.bilibili.com/video/BV16c411A7xq/) | 玻尔能级跃迁(https://www.bilibili.com/video/BV1Au411x7nS/) | 衰变半衰期(https://www.bilibili.com/video/BV1rk4y1W7ee/) | 四种核反应(https://www.bilibili.com/video/BV1JX4y1877e/) | 质能方程(https://www.bilibili.com/video/BV1im4y1i74S/)
 - 机械波核心：波的产生传播(https://www.bilibili.com/video/BV1W84y1w7pK/) | 波形图(https://www.bilibili.com/video/BV1yX4y1Z7jr/) | 同侧法(https://www.bilibili.com/video/BV1Lg4y1x7oB/) | 波形图+振动图(https://www.bilibili.com/video/BV1ak4y147TZ/)
 - 动量核心：动量定理冲量(https://www.bilibili.com/video/BV1At4y187H4/) | 动量守恒上(https://www.bilibili.com/video/BV1nG411x7N1/) | 动量守恒下(https://www.bilibili.com/video/BV1zr4y1M7BD/) | 碰撞分类核心方程(https://www.bilibili.com/video/BV1Nr4y1u7tH/)
+
+
+---
+
+## 五、四科「题型技巧课」全量分级总表（必看 vs 以题带课救援 vs 坚决舍弃）
+
+> **使用规则**：
+> - **🟢 必看题型课**：已全部排入上方正文日常主线，到进度规划老师会主动发给你看，绝不漏掉任何一个高频必考模型；
+> - **🟡 以题带课救援库**：平时先直接刷纸质教辅（省时间）；**只要在某章刷题连卡 2 道同类题，立刻回本表点开对应救援链接 1.5x 定点打补丁**！
+> - **🔴 战略舍弃课**：520–535 分目标下的低性价比时间黑洞，一轮严禁点开死磕。
+
+| 科目 | 🟢 已纳入主线必看的高频题型课 | 🟡 「以题带课」刷题卡壳救援清单（卡哪块点哪集） | 🔴 已核实坚决舍弃的压轴/重复题型课 |
+| :--- | :--- | :--- | :--- |
+| **📐 数学**<br/>(`BV147411K7xu`) | • 解三角：`P80`解个数、`P81`边角化简、`P82`最值<br/>• 立几向量：`P93`平行辅助线、`P95-96`垂直技巧、`P99`外接球上、`P114`四点共面、`P115`不好建系策略<br/>• 解析几何：`P126`圆最值、`P129`对称、`P131-132`椭圆题型与离心率、`P134`椭圆大题上手、`P140-141`抛物线结论与大题方法论<br/>• 数列：`P155-158`四大求和、求通项、奇偶数列 | • 建系大题卡壳 → [`P116` 三道题搞定建系(45m)](https://www.bilibili.com/video/BV147411K7xu/?p=116)<br/>• 立几综合手生 → [`P117` 立体几何必会十题(40m)](https://www.bilibili.com/video/BV147411K7xu/?p=117)<br/>• 圆的参数/数形 → [`P127` 直线和圆数形结合(20m)](https://www.bilibili.com/video/BV147411K7xu/?p=127)<br/>• 圆锥第1问与弦长 → [`P142` 弦长面积问题(54m)](https://www.bilibili.com/video/BV147411K7xu/?p=142)<br/>• 数列中档刷题 → [`P159` 数列必做十题上(51m)](https://www.bilibili.com/video/BV147411K7xu/?p=159) | `P83-84`多三角形/奔驰定理、`P98`立几动点、`P100-101`内切球拔高、`P118`最难立几、`P128`隐圆阿氏圆、`P143-148`圆锥定点/切线/阿基米德压轴、`P160-161`数列压轴、`P171-182`导数隐零点/放缩/同构/极值点偏移 |
+| **🧪 化学**<br/>(`BV1Qi4y1R7tW`) | • 计量与推断：`P35`摩尔八卦图、`P39` $N_A$题型、`P51`背周期表、`P58-59`短周期推断<br/>• 原理核心：`P101`反应机理能量图(福建必考!)、`P108`平衡图像、`P114` $K_p$计算、`P148`原电池题型<br/>• 物构与有机：`P178`晶体密度计算、`P198`苯环同分异构、`P199`有机物共线共面 | • 气体定律卡壳 → [`P36` 阿伏加德罗定律题型(18m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=36)<br/>• 钠混合物守恒 → [`P38` 钠及化合物计算(26m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=38)<br/>• 铁铜先后反应 → [`P47` Fe+Cu反应题型(20m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=47)<br/>• 氮计算与实验 → [`P70` 氮氧化物计算(28m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=70) / [`P72` 氮实验探究(32m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=72)<br/>• 盖斯定律卡壳 → [`P93` 反应热重难点(35m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=93)<br/>• 惰性气体 $K_p$ → [`P115` 含不反应气体Kp计算(34m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=115)<br/>• 弱酸稀释比较 → [`P132` 弱酸弱碱稀释(33m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=132)<br/>• 电化学写电极式 → [`P150` 二次电池(32m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=150) / [`P152` 电解电极式技巧(28m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=152)<br/>• 前四周期/配合物 → [`P159` 前四周期推断(39m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=159) / [`P179` 配合物题型(58m)](https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=179) | `P24`陌生氧还拔高、`P37`十字交叉、`P48`铁与酸拔高、`P60`含结构式拔高推断、`P66`浓硫酸计算、`P71`硝酸拔高计算、`P75-89`必修二重复课、`P116-117`多反应/绝热等效平衡、**`P133-140` 10h离子分布分数/滴定压轴曲线** |
+| **🧬 生物**<br/>(`BV1YC4y1o7E3`) | • 必修一：`P20`质壁分离、`P29`色素实验、`P30-31`光合呼吸经典题与曲线、`P37-38`减数图像与曲线<br/>• 必修二：`P47`分离解题法、`P51-52`互推与致死9331、`P58`伴性重难点、`P66`碱基计算、`P70`基因表达、`P82`基因频率<br/>• 选必一二三：`P92-94`膜电位/指针/突触传递、`P98`激素题型、`P103`免疫考点、`P107`向性运输、`P117`食物网、`P133`单克隆抗体、`P138-140`基因工程与PCR专题 | • 蛋白质分子量 → [`P13` 蛋白质计算(25m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=13)<br/>• 细胞器辨析错 → [`P17` 细胞膜考点(15m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=17) / [`P18` 细胞器考点(14m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=18)<br/>• 酶曲线实验错 → [`P23` 酶考点(23m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=23)<br/>• 有丝/分离特殊题 → [`P33` 有丝考点(20m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=33) / [`P48` 分离特殊题(26m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=48)<br/>• 遗传系谱图卡壳 → [`P59` 伴性遗传图谱题(39m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=59)<br/>• 半保留同位素 → [`P67` DNA复制计算(24m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=67)<br/>• 染色体变异判别 → [`P74` 结构变异(18m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=74) / [`P75` 数目变异(24m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=75)<br/>• 穿膜层数/水肿 → [`P88` 组织水肿与穿膜(22m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=88)<br/>• 种群/生态/发酵题 → [`P111` 种群题(21m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=111) / [`P119` 生态系统题(23m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=119) / [`P125` 发酵选择(22m)](https://www.bilibili.com/video/BV1YC4y1o7E3/?p=125) | 基础纯刷题重复集（`P14/26/36/43/73/77/81/113/121`，直接做纸质100讲更快）+ 高难拔高集（`P21/27/39/41`、**`P54-55`自由组合压轴大题**、**`P61-63`外省伴性压轴大题**、`P99/118`） |
+| **⚡ 物理**<br/>(`BV1eZ4y1h7wi` + `BV1AL4y1P7wB`) | • 静电场：`第5集`三点电荷、`第11集`匀强场动力学、`第18集`静电平衡、`第19集`功能势综合、`第22集`三点法求场强、`第26集`轨迹、`第31集`电容动态、`第33集`类平抛、`第39-40集` $\varphi$-$x$/$E$-$x$图<br/>• 电路实验磁场：`第48/50集`动态电路、`第55-62,65集`电学实验全套、`第73集`环形电流、`第76集`磁场基础轨迹、`第83/85集`速度选择器与质谱仪<br/>• 电磁交流：单棒全套(无外力/恒力/焦耳热/电量)、`i-t`图像排除法、自感、交流四值、变压器动态、远距离输电 | • 库仑受力分解卡壳 → [`第4集` 库仑力平衡(47m)](https://www.bilibili.com/video/BV1VF411773F/)<br/>• 等差等势面卡壳 → [`第17集` 列表法等势面(21m)](https://www.bilibili.com/video/BV1v3411V7gB/)<br/>• 示波管大题卡壳 → [`第34集` 示波器(35m)](https://www.bilibili.com/video/BV1KY411T7RQ/)<br/>• 含电容器闭合电路 → [`第49集` 含容电路分析(43m)](https://www.bilibili.com/video/BV1TF411N7Ge/)<br/>• 电动机与功率效率 → [`第52集`(41m)](https://www.bilibili.com/video/BV1wN4y1L7Kd/) / [`第53集`(35m)](https://www.bilibili.com/video/BV1AV4y1j7K6/)<br/>• 小灯泡伏安曲线 → [`第63集` 伏安特性线上(22m)](https://www.bilibili.com/video/BV1zB4y157jf/)<br/>• 单棒动量求时间 → [`电磁17` 动量求单棒(39m)](https://www.bilibili.com/video/BV1YY4y1f7Kf/) | `第2集`验电器、`第6集`电摆、`第9集`挖补法、`第23/25/27/32集`二级进阶、`第35-38集`周期场与竖直圆、`第54集`最大功率压轴、`第71-72集`安培力进阶、**`第77-82,87集`磁场放缩圆/旋转圆/叠加场压轴**、**`电磁22-29`双棒与复杂线框压轴** |
