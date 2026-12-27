@@ -1,8 +1,17 @@
-# 四科精选网课精确直达链接库（60 天剪枝必看版）
+# 四科精选网课精确直达链接库（2026-12-27 全量逐集实审封版）
 
-> 供规划老师每日派发次日任务单时直接复制精确 URL，严禁编造链接。
+> **全量实审说明（零漏题型 + 零错位）**：
+> 1. 已通过 `bilibili-course-inspector` 拉取四科全部原始未剪枝分集，逐集排查所有“题型技巧课”：
+>    - **默认无后缀** ＝ **一轮必看主干课**（概念底盘 + 高频必考短平快模型，一集不漏）；
+>    - **标注 `【以题带课】`** ＝ **刷教辅卡壳备选课**（平时先直接刷《必刷100讲》/《解题觉醒》，做题顺就直接省下时间；连卡 2 题再点开 1.5x 定点补看）；
+>    - 未收录的其余集数均已核实为：必修二与选必重复课、10h 离子压轴曲线、放缩圆/双棒/导数圆锥压轴等低性价比黑洞（详见 [`fujian_exam_roi.md`](./fujian_exam_roi.md)）。
+> 2. **重要修复**：已捕获并修正一化儿合集近期新增视频导致的 **`P55–P199` 分 P 顺延 `+1` 偏移**，并一次性补全跳跳学长 **《选修系统课》（电磁感应 + 交变电流 + 寒假回炉备查）** 全部精确直达 BV 链接！
 
-## 一、数学：一数全集（BV147411K7xu，73 集 / 34.75h）
+---
+
+## 一、数学：一数全集（`BV147411K7xu`，已校准零偏移）
+
+### 1. 已完结模块（三角函数与恒等变换 P43–P65，已全部拿下 ✅）
 - P43 (20m) | 三角函数】1任意角的表示（易） | https://www.bilibili.com/video/BV147411K7xu/?p=43
 - P44 (17.6m) | 三角函数】2弧度制（易） | https://www.bilibili.com/video/BV147411K7xu/?p=44
 - P45 (17.1m) | 三角函数】3弧长与扇形面积公式（易） | https://www.bilibili.com/video/BV147411K7xu/?p=45
@@ -24,10 +33,26 @@
 - P62 (21.1m) | 三角恒等变换】6二倍角与半角公式复习（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=62
 - P63 (27.7m) | 三角恒等变换】7辅助角公式（易） | https://www.bilibili.com/video/BV147411K7xu/?p=63
 - P65 (38.9m) | 三角恒等变换】9恒等变换公式大梳理（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=65
-- P79 (32m) | 解三角形】1正余弦定理基础（易） | https://www.bilibili.com/video/BV147411K7xu/?p=79
-- P80 (25m) | 解三角形】2角形解个数与测量（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=80
+
+### 2. 解三角形（必看 4 集；跳 P83 多三角形拔高、P84 奔驰定理）
+- P79 (32m) | 解三角形】1正余弦定理基础（易）【✅已看】 | https://www.bilibili.com/video/BV147411K7xu/?p=79
+- P80 (25m) | 解三角形】2角形解个数与测量（中档）【✅已看】 | https://www.bilibili.com/video/BV147411K7xu/?p=80
 - P81 (35m) | 解三角形】3边角化简（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=81
 - P82 (24.2m) | 解三角形】4最值范围问题（中档-拔高） | https://www.bilibili.com/video/BV147411K7xu/?p=82
+
+### 3. 数列（必看 10 集；跳 P159–161 必做十题拔高）
+- P149 (14.1m) | 数列】1数列的基本概念（易） | https://www.bilibili.com/video/BV147411K7xu/?p=149
+- P150 (24.9m) | 数列】2等差数列定义（易） | https://www.bilibili.com/video/BV147411K7xu/?p=150
+- P151 (42.9m) | 数列】3公式+结论+变形（易-中档-稍难） | https://www.bilibili.com/video/BV147411K7xu/?p=151
+- P152 (38m) | 数列】4等比数列定义与公式（易） | https://www.bilibili.com/video/BV147411K7xu/?p=152
+- P153 (13.6m) | 数列】5等比数列的常见结论（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=153
+- P154 (37.8m) | 数列】6等差等比公式考点综合梳理（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=154
+- P155 (39.7m) | 数列】7数列求和：错位相减+裂项相消（中档-拔高） | https://www.bilibili.com/video/BV147411K7xu/?p=155
+- P156 (15.2m) | 数列】8数列求和：分组求和+倒序相加（易-中档） | https://www.bilibili.com/video/BV147411K7xu/?p=156
+- P157 (46.2m) | 数列】9数列求通项重要方法总结（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=157
+- P158 (40.5m) | 数列】10奇偶数列问题全梳理（中档-拔高） | https://www.bilibili.com/video/BV147411K7xu/?p=158
+
+### 4. 立体几何与空间向量（必看 19 集 + 以题带课 1 集；跳 P98 动点、P100–101 内切球拔高、P118 最难大题）
 - P87 (37.4m) | 立体几何】1空间几何体（基础） | https://www.bilibili.com/video/BV147411K7xu/?p=87
 - P88 (12.8m) | 立体几何】2斜二测画法（基础） | https://www.bilibili.com/video/BV147411K7xu/?p=88
 - P89 (26.4m) | 立体几何】3柱体、锥体、台体的体积（基础） | https://www.bilibili.com/video/BV147411K7xu/?p=89
@@ -47,6 +72,9 @@
 - P113 (51.7m) | 空间向量】5空间中的距离问题（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=113
 - P114 (19.4m) | 空间向量】四点共面问题（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=114
 - P115 (48.7m) | 空间向量】6立体几何不好建系的处理策略（中档-稍难） | https://www.bilibili.com/video/BV147411K7xu/?p=115
+- P116 (44.7m) | 三道题搞定建系【以题带课：建系大题卡壳时看】 | https://www.bilibili.com/video/BV147411K7xu/?p=116
+
+### 5. 直线圆与圆锥曲线基础（必看 19 集 + 以题带课 1 集；跳 P127–128 隐圆、P143–148 定点/阿基米德压轴）
 - P119 (28.5m) | 直线与圆】1 直线倾斜角与斜率（易） | https://www.bilibili.com/video/BV147411K7xu/?p=119
 - P120 (15.2m) | 直线与圆】2 直线的方程（易） | https://www.bilibili.com/video/BV147411K7xu/?p=120
 - P121 (32.6m) | 直线与圆】3 交点坐标与距离公式（易-中档） | https://www.bilibili.com/video/BV147411K7xu/?p=121
@@ -66,38 +94,27 @@
 - P139 (26.8m) | 圆锥曲线】10抛物线的标准方程与常见题型（易） | https://www.bilibili.com/video/BV147411K7xu/?p=139
 - P140 (26.8m) | 圆锥曲线】11抛物线常见二级结论（中档-稍难） | https://www.bilibili.com/video/BV147411K7xu/?p=140
 - P141 (32.2m) | 圆锥曲线大题】12解析大题方法论（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=141
-- P149 (14.1m) | 数列】1数列的基本概念（易） | https://www.bilibili.com/video/BV147411K7xu/?p=149
-- P150 (24.9m) | 数列】2等差数列定义（易） | https://www.bilibili.com/video/BV147411K7xu/?p=150
-- P151 (42.9m) | 数列】3公式+结论+变形（易-中档-稍难） | https://www.bilibili.com/video/BV147411K7xu/?p=151
-- P152 (38m) | 数列】4等比数列定义与公式（易） | https://www.bilibili.com/video/BV147411K7xu/?p=152
-- P153 (13.6m) | 数列】5等比数列的常见结论（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=153
-- P154 (37.8m) | 数列】6等差等比公式考点综合梳理（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=154
-- P155 (39.7m) | 数列】7数列求和：错位相减+裂项相消（中档-拔高） | https://www.bilibili.com/video/BV147411K7xu/?p=155
-- P156 (15.2m) | 数列】8数列求和：分组求和+倒序相加（易-中档） | https://www.bilibili.com/video/BV147411K7xu/?p=156
-- P157 (46.2m) | 数列】9数列求通项重要方法总结（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=157
-- P158 (40.5m) | 数列】10奇偶数列问题全梳理（中档-拔高） | https://www.bilibili.com/video/BV147411K7xu/?p=158
+- P142 (54.2m) | 圆锥曲线大题】13弦长、面积问题【以题带课：练第1问与韦达步骤分备选】 | https://www.bilibili.com/video/BV147411K7xu/?p=142
 
-## 二、化学：一化儿全集（BV1Qi4y1R7tW，130 集 / 107.35h）
-- P3 (49.7m) | 【物质分类及转化】【一化辞典】1.根据物质的组成和性质分类 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=3
-- P4 (46.2m) | 【物质分类及转化】【一化辞典】2.分散系及其分类 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=4
-- P5 (66.4m) | 【物质分类及转化】【一化辞典】3.酸、碱、盐性质+物质的转化 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=5
-- P6 (13.9m) | 【物质分类及转化】【考点精华】高中常见的混合物（基础） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=6
-- P7 (61m) | 【离子反应】【一化辞典】1.电解质与电离方程式 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=7
-- P8 (45.5m) | 【离子反应】【一化辞典】2.离子反应与离子方程式书写 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=8
-- P9 (56.6m) | 【离子反应】【一化辞典】3.离子共存+离子检验（初高衔接版） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=9
-- P12 (23.6m) | 【离子反应】【考点精华】离子方程式正误判断（中档+重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=12
-- P13 (32.8m) | 【离子反应】【考点精华】离子方程式正误判断-高一9月阶段总结（中档+重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=13
-- P14 (30.2m) | 【氧化还原】【初高衔接】1.高中生必须要会的化合价判断能力 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=14
-- P15 (38.9m) | 【氧化还原】【一化辞典】2.氧化还原的基本概念 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=15
-- P16 (44.5m) | 【氧化还原】【一化辞典】3.氧化剂与还原剂 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=16
-- P17 (38.7m) | 【氧化还原】【一化辞典】4.氧化还原反应中电子转移的表示方法 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=17
-- P18 (55.4m) | 【氧化还原】【一化辞典】5.氧化还原方程式配平 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=18
-- P19 (80.6m) | 【氧化还原】【一化辞典】6.氧化还原反应的普遍规律 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=19
-- P20 (28.5m) | 【氧化还原】【一化辞典】7.氧化还原反应的特殊规律-归中反应+歧化反应 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=20
-- P21 (40.4m) | 【氧化还原】【一化辞典】8.新情境下氧化还原方程式书写 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=21
-- P22 (20.8m) | 【氧化还原】【一化辞典】9.氧化还原反应的强弱规律 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=22
-- P23 (16.8m) | 【氧化还原】【考点精华】氧化性还原性强弱判断题型（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=23
-- P25 (75.1m) | 【钠及化合物】【一化辞典】1.钠元素+钠单质+钠的氧化物 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=25
+### 6. 1.20 质检后 · 二轮定向补丁备查库（概率统计大题 + 导数保第 1 问）
+- P107 (27.9m) | 概率必修】6概率常考大题串讲（中档）【质检后按需补】 | https://www.bilibili.com/video/BV147411K7xu/?p=107
+- P165 (32.4m) | 导数】4导数与切线问题汇总（易-中档）【二轮保第1问】 | https://www.bilibili.com/video/BV147411K7xu/?p=165
+- P166 (33.4m) | 导数】5导数的运用：单调性、极值（易-中档）【二轮保第1问】 | https://www.bilibili.com/video/BV147411K7xu/?p=166
+- P187 (57m) | 概率选修】1条件概率（易）【质检后按需补】 | https://www.bilibili.com/video/BV147411K7xu/?p=187
+- P188 (46.2m) | 概率选修】2全概率公式（易-中档）【质检后按需补】 | https://www.bilibili.com/video/BV147411K7xu/?p=188
+- P189 (77m) | 概率选修】3离散型随机变量分布列与数字特征（易）【质检后按需补】 | https://www.bilibili.com/video/BV147411K7xu/?p=189
+- P190 (59.9m) | 概率选修】4二项分布（易-中档）【质检后按需补】 | https://www.bilibili.com/video/BV147411K7xu/?p=190
+- P191 (47.8m) | 概率选修】5超几何分布（易-中档）【质检后按需补】 | https://www.bilibili.com/video/BV147411K7xu/?p=191
+- P197 (21.5m) | 统计选修】3独立性检验（易）【质检后按需补】 | https://www.bilibili.com/video/BV147411K7xu/?p=197
+
+---
+
+## 二、化学：一化儿全集（`BV1Qi4y1R7tW`，已修正 `P55–P199` 实时分 P 偏移！）
+
+### 1. 必修一 Ch1（P3–P23 已有基础，跳过重复看课 ✅）
+- P25 (75.1m) | 【钠及化合物】【一化辞典】1.钠元素+钠单质+钠的氧化物【✅已看】 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=25
+
+### 2. 必修一 无机核心 + 物质的量 + 元素周期律（无机开 1.4–1.5x 倍速过！）
 - P26 (61.4m) | 【钠及化合物】【一化辞典】2.碳酸钠+碳酸氢钠 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=26
 - P27 (81.1m) | 【氯及化合物】【一化辞典】1.氯气的性质及其用途 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=27
 - P28 (49.7m) | 【氯及化合物】【一化辞典】2.氯气实验室制备+次氯酸 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=28
@@ -108,120 +125,127 @@
 - P33 (35.1m) | 【物质的量】【一化辞典】4.物质的量浓度 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=33
 - P34 (16.9m) | 【物质的量】【实验】5.配制一定物质的量浓度的溶液 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=34
 - P35 (14.4m) | 【物质的量】【考点精华】物质的量计算之摩尔八卦图（基础+重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=35
+- P38 (25.8m) | 【物质的量】【考点精华】钠及其化合物的计算题型【以题带课：刷钠混合物守恒卡壳时看】 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=38
 - P39 (44.4m) | 【物质的量】【阶段强化】阿伏加德罗常数题型(含Na、Cl、Fe等考点)(中档) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=39
 - P40 (79m) | 【铁及化合物】【一化辞典】1.铁单质+铁的氧化物 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=40
-- P41 (68.6m) | 【铁及化合物】【一化辞典】2.铁的氢氧化物+铁盐与亚铁盐+铁及其化合物的转化关系 (上) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=41
-- P42 (64.7m) | 【铁及化合物】【一化辞典】3.铁的氢氧化物+铁盐与亚铁盐+铁及其化合物的转化关系 (下) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=42
-- P43 (22m) | 【铁及化合物】【一化辞典】4.铁三角 (经典课程补充) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=43
-- P45 (35.2m) | 【铝及化合物】【一化辞典】铝及其化合物+铝三角 (经典课程补充) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=45
+- P41 (68.6m) | 【铁及化合物】【一化辞典】2.铁的氢氧化物+铁盐与亚铁盐+转化关系(上) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=41
+- P42 (64.7m) | 【铁及化合物】【一化辞典】3.铁的氢氧化物+铁盐与亚铁盐+转化关系(下) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=42
+- P43 (22m) | 【铁及化合物】【一化辞典】4.铁三角(经典课程补充) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=43
 - P46 (60.3m) | 【物质的量】【一化辞典】物质的量在化学方程式中计算的应用 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=46
+- P47 (20.3m) | 【铁及化合物】【考点精华】Fe+Cu与FeCl3+CuCl2溶液反应题型【以题带课】 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=47
 - P49 (63.4m) | 【原子结构 元素周期律】【一化辞典】1.原子结构+核素+同位素 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=49
 - P50 (57.7m) | 【原子结构 元素周期律】【一化辞典】2.元素周期表 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=50
 - P51 (8.1m) | 【原子结构 元素周期律】【一化小技巧】3.元素周期表要背啥？该咋背？ | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=51
-- P52 (51.5m) | 【物质结构 元素周期律】4.碱金属+卤族元素+主族元素位置推导法 (上) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=52
-- P53 (50.6m) | 【物质结构 元素周期律】5.碱金属+卤族元素+主族元素位置推导法 (下) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=53
-- P54 (65.2m) | 【物质结构 元素周期律】6.元素周期律 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=54
-- P55 (15.9m) | 【原子结构 元素周期律】【一化辞典】7.化学键（上） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=55
-- P56 (14.7m) | 【原子结构 元素周期律】【一化辞典】8.化学键（下） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=56
-- P57 (27.6m) | 【元素周期律】【考点精华】短周期主族元素推断方法（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=57
-- P58 (15.6m) | 【元素周期律】【考点精华】周期律+元素推断综合题型（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=58
-- P60 (41.4m) | 【硫及化合物】【一化辞典】1.硫单质 硫的氧化物的物理性质 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=60
-- P61 (66.9m) | 【硫及化合物】【一化辞典】2.硫的氧化物的化学性质 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=61
-- P62 (56.4m) | 【硫及化合物】【一化辞典】3.酸雨+二氧化硫实验制备+硫的氧化物例题 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=62
-- P63 (99.8m) | 【硫及化合物】【一化辞典】4.硫酸 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=63
-- P64 (73.6m) | 【硫及化合物】【一化辞典】5.硫酸盐+硫酸根离子检验+不同价态含硫物质的转化 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=64
-- P66 (69.2m) | 【氮及化合物】【一化辞典】1.氮元素 氮气 氮的氧化物 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=66
-- P67 (50.2m) | 【氮及化合物】【一化辞典】2.氨 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=67
-- P68 (57.3m) | 【氮及化合物】【一化辞典】3.铵盐 氨气的实验室制备 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=68
-- P73 (24.3m) | 【硅及化合物】【一化辞典】硅单质与硅的化合物 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=73
-- P89 (57.3m) | 【选必一 热效应】【一化辞典】1.焓变+反应热+热化学方程式+燃烧热（上） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=89
-- P90 (60.5m) | 【选必一 热效应】【一化辞典】2.焓变+反应热+热化学方程式+燃烧热（下） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=90
-- P91 (62.5m) | 【选必一 热效应】【一化辞典】3.反应热计算与盖斯定律（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=91
-- P93 (66.1m) | 【选必一 反应速率】【一化辞典】1.基元反应+反应历程+活化能+催化剂+过渡态+中间产物+决速步 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=93
-- P94 (50.2m) | 【选必一 反应速率】【一化辞典】2.化学反应速率基本概念+阿伦尼乌斯公式 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=94
-- P95 (62.2m) | 【选必一 反应速率】【一化辞典】3.影响反应速率因素-浓度和压强效应 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=95
-- P96 (60m) | 【选必一 反应速率】【一化辞典】4.影响反应速率因素-温度与催化剂 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=96
-- P102 (49.2m) | 【选必一 化学平衡】【一化辞典】1.化学平衡状态与平衡标志（上） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=102
-- P103 (60.4m) | 【选必一 化学平衡】【一化辞典】2.化学平衡状态与平衡标志（下） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=103
-- P104 (84.2m) | 【选必一 化学平衡】【一化辞典】3.化学平衡常数 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=104
-- P105 (91.8m) | 【选必一 化学平衡】【一化辞典】4.化学平衡移动+勒夏特列原理 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=105
-- P106 (80m) | 【选必一 化学平衡】【一化辞典】5.化学平衡移动与转化率规律 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=106
-- P107 (101.9m) | 【选必一 化学平衡】【一化辞典】6.化学平衡图像题型 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=107
-- P113 (25.8m) | 【选必一 化学平衡】【考点精华】高考热点Kp计算题（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=113
-- P117 (76.6m) | 【选必一 离子平衡】【一化辞典】1.弱电解质的电离平衡 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=117
-- P118 (52.4m) | 【选必一 离子平衡】【一化辞典】2.电离平衡常数 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=118
-- P119 (110.6m) | 【选必一 离子平衡】【一化辞典】3.水的电离与溶液酸碱性 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=119
-- P120 (22.8m) | 【选必一 离子平衡】【一化辞典】 (经典课程补充) pH计算-基础版 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=120
-- P123 (86.9m) | 【选必一 离子平衡】【一化辞典】6.酸碱中和滴定（上） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=123
-- P125 (88.4m) | 【选必一 离子平衡】【一化辞典】8.盐类水解基本概念 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=125
-- P126 (111.1m) | 【选必一 离子平衡】【一化辞典】9.盐类水解的规律与应用 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=126
-- P128 (78.2m) | 【选必一 离子平衡】【一化辞典】11.水溶液中的“三守恒” | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=128
-- P129 (119m) | 【选必一 离子平衡】【一化辞典】12.沉淀溶解平衡 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=129
-- P140 (78.9m) | 【选必一 电化学】【一化辞典】1.原电池基本概念 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=140
-- P141 (75.4m) | 【选必一 电化学】【一化辞典】2.原电池的电极反应式书写 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=141
-- P142 (90m) | 【选必一 电化学】【一化辞典】3.化学电源 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=142
-- P143 (70.8m) | 【选必一 电化学】【一化辞典】4.电解池基本概念 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=143
-- P144 (42.4m) | 【选必一 电化学】【一化辞典】5.电解池的电极反应式书写 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=144
-- P145 (86.7m) | 【选必一 电化学】【一化辞典】6.电解原理的应用 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=145
-- P146 (66m) | 【选必一 电化学】【一化辞典】7.金属的腐蚀与防护 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=146
-- P147 (43.2m) | 【选必一 电化学】【考点精华】原电池原理题型（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=147
-- P150 (28.5m) | 【选必一 电化学】【一化辞典】2.惰性电极电解电解质溶液的四大类型 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=150
-- P152 (44.2m) | 【选必二 原子结构】【一化辞典】1.能层+能级+电子云 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=152
-- P153 (34.7m) | 【选必二 原子结构】【一化辞典】2.构造原理+电子排布式+原子结构示意图 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=153
-- P154 (12.9m) | 【选必二 原子结构】【一化辞典】2.构造原理+泡利原理+洪特规则 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=154
-- P155 (30m) | 【选必二 原子结构】【一化辞典】3.电子排布式与轨道表示 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=155
-- P156 (52.2m) | 【选必二 原子结构】【一化辞典】4.原子结构与元素周期表 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=156
-- P157 (64.5m) | 【选必二 原子结构】【一化辞典】5.电离能与电负性 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=157
-- P161 (20m) | 【选必二 分子结构】【一化辞典】1.共价键的形成+σ键和π键 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=161
-- P162 (15.1m) | 【选必二 分子结构】【一化辞典】2.共价键的键参数（键长、键能、键角） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=162
-- P163 (21.8m) | 【选必二 分子结构】【一化辞典】3.VSEPR模型与分子空间结构-基本概念（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=163
-- P164 (11.4m) | 【选必二 分子结构】【一化辞典】4.VSEPR模型与分子空间结构-动画展示 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=164
-- P165 (30.5m) | 【选必二 分子结构】【一化辞典】5.杂化轨道理论-sp与sp2与sp3（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=165
-- P166 (29.6m) | 【选必二 分子结构】【一化辞典】6.杂化轨道与π键-大π键 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=166
-- P167 (31.8m) | 【选必二 分子结构】【一化辞典】7.键的极性与分子的极性 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=167
-- P168 (34.2m) | 【选必二 分子结构】【一化辞典】8.氢键与范德华力（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=168
-- P169 (24.2m) | 【选必二 分子结构】【一化辞典】9.分子的手性（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=169
-- P170 (23m) | 【选必二 晶体】【一化辞典】1.物质的聚集状态与晶体的常识 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=170
-- P171 (59.2m) | 【选必二 晶体】【一化辞典】2.晶胞 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=171
-- P172 (37.3m) | 【选必二 晶体】【一化辞典】3.分子晶体与共价晶体 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=172
-- P173 (20.9m) | 【选必二 晶体】【一化辞典】4.金属键与金属晶体 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=173
-- P174 (28.6m) | 【选必二 晶体】【一化辞典】5.离子晶体 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=174
-- P175 (16.7m) | 【选必二 晶体】【一化辞典】6.过渡晶体与混合型晶体 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=175
-- P176 (34.2m) | 【选必二 晶体】【一化辞典】7.配位键与配合物 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=176
-- P177 (41.7m) | 【选必二 晶体】【考点精华】晶体密度计算题型 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=177
-- P179 (27.4m) | 【选必三 有机】【一化辞典】1.有机物的命名（烷+烯+炔） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=179
-- P180 (35.4m) | 【选必三 有机】【一化辞典】2.有机物的命名（烃的衍生物） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=180
-- P181 (29.5m) | 【选必三 有机】【一化辞典】3.有机物的命名（含苯环结构的有机物）.mp4 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=181
-- P182 (44.4m) | 【选必三 有机】【一化辞典】4.研究有机化合物的一般方法 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=182
-- P183 (39.6m) | 【选必三 有机】【一化辞典】5.烯烃 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=183
-- P184 (24.5m) | 【选必三 有机】【一化辞典】6.炔烃 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=184
-- P185 (36.2m) | 【选必三 有机】【一化辞典】7.苯与芳香烃 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=185
-- P186 (43.6m) | 【选必三 有机】【一化辞典】8.卤代烃 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=186
-- P187 (57.4m) | 【选必三 有机】【一化辞典】9.烃的衍生物-醇 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=187
-- P188 (30.8m) | 【选必三 有机】【一化辞典】10.烃的衍生物-酚 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=188
-- P189 (45.5m) | 【选必三 有机】【一化辞典】11.烃的衍生物-醛 酮 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=189
-- P190 (55m) | 【选必三 有机】【一化词典】12羧酸 酯 油脂 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=190
-- P191 (27.9m) | 【选必三 有机】【一化辞典】13.胺与酰胺 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=191
-- P192 (103.9m) | 【选必三 有机】【一化辞典】14.生物大分子：糖类+蛋白质+核酸 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=192
-- P193 (141.8m) | 【选必三 有机】【一化辞典】15.有机合成的碳骨架的构建与官能团引入 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=193
-- P194 (36.4m) | 【选必三 有机】【一化辞典】16.有机反应类型梳理-取代反应 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=194
-- P195 (30.9m) | 【选必三 有机】【一化辞典】17.有机反应类型梳理-加成反应 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=195
-- P197 (33.9m) | 【选必三 有机】【考点精华】含苯环结构的异构体判断（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=197
-- P198 (41.8m) | 【选必三 有机】【考点精华】有机物共线与共面问题（拔高/重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=198
+- P52 (51.5m) | 【物质结构 元素周期律】【一化辞典】4.碱金属+卤族元素+主族元素位置推导法(上) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=52
+- P53 (50.6m) | 【物质结构 元素周期律】【一化辞典】5.碱金属+卤族元素+主族元素位置推导法(下) | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=53
+- P54 (65.2m) | 【物质结构 元素周期律】【一化辞典】6.元素周期律 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=54
+- P56 (15.9m) | 【原子结构 元素周期律】【一化辞典】7.化学键（上） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=56
+- P57 (14.7m) | 【原子结构 元素周期律】【一化辞典】8.化学键（下） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=57
+- P58 (27.6m) | 【元素周期律】【考点精华】短周期主族元素推断方法（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=58
+- P59 (15.6m) | 【元素周期律】【考点精华】周期律+元素推断综合题型（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=59
+- P62 (66.9m) | 【硫及化合物】【一化辞典】2.硫的氧化物的化学性质 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=62
+- P64 (99.8m) | 【硫及化合物】【一化辞典】4.硫酸 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=64
+- P65 (73.6m) | 【硫及化合物】【一化辞典】5.硫酸盐+硫酸根离子检验+不同价态含硫物质的转化 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=65
+- P67 (69.2m) | 【氮及化合物】【一化辞典】1.氮元素 氮气 氮的氧化物 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=67
+- P68 (50.2m) | 【氮及化合物】【一化辞典】2.氨 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=68
+- P69 (57.3m) | 【氮及化合物】【一化辞典】3.铵盐 氨气的实验室制备 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=69
 
-## 三、生物：一生儿全集（BV1YC4y1o7E3，核心辞典/实验 + 高频难点考点）
-- P4 (29m) | 1走进细胞【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=4
-- P6 (19.5m) | 分子】3元素化合物【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=6
-- P7 (30.3m) | 分子】4水和无机盐【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=7
-- P8 (24.5m) | 分子】5糖和脂质【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=8
-- P9 (26.4m) | 分子】6蛋白质【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=9
-- P10 (25.4m) | 分子】7核酸【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=10
-- P11 (18.4m) | 分子】8显微镜【实验】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=11
+### 3. 选必二 · 物质结构与晶体（提前学！福建提分最快金矿）
+- P153 (44.2m) | 【选必二 原子结构】【一化辞典】1.能层+能级+电子云 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=153
+- P154 (34.7m) | 【选必二 原子结构】【一化辞典】2.构造原理+电子排布式+原子结构示意图 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=154
+- P155 (44.6m) | (新)【选必二 原子结构】【一化辞典】3.泡利原理+洪特规则+轨道表示式 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=155
+- P156 (46.1m) | (新)【选必二 原子结构】【一化辞典】前四周期元素原子的电子排布式与轨道表示式 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=156
+- P157 (52.2m) | 【选必二 原子结构】【一化辞典】4.原子结构与元素周期表 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=157
+- P158 (64.5m) | 【选必二 原子结构】【一化辞典】5.电离能与电负性 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=158
+- P162 (20m) | 【选必二 分子结构】【一化辞典】1.共价键的形成+σ键和π键 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=162
+- P163 (15.1m) | 【选必二 分子结构】【一化辞典】2.共价键的键参数（键长、键能、键角） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=163
+- P164 (21.8m) | 【选必二 分子结构】【一化辞典】3.VSEPR模型与分子空间结构-基本概念（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=164
+- P165 (11.4m) | 【选必二 分子结构】【一化辞典】4.VSEPR模型与分子空间结构-动画展示 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=165
+- P166 (30.5m) | 【选必二 分子结构】【一化辞典】5.杂化轨道理论-sp与sp2与sp3（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=166
+- P167 (29.6m) | 【选必二 分子结构】【一化辞典】6.杂化轨道与π键-大π键 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=167
+- P168 (31.8m) | 【选必二 分子结构】【一化辞典】7.键的极性与分子的极性 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=168
+- P169 (34.2m) | 【选必二 分子结构】【一化辞典】8.氢键与范德华力（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=169
+- P170 (24.2m) | 【选必二 分子结构】【一化辞典】9.分子的手性（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=170
+- P171 (23m) | 【选必二 晶体】【一化辞典】1.物质的聚集状态与晶体的常识 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=171
+- P172 (59.2m) | 【选必二 晶体】【一化辞典】2.晶胞 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=172
+- P173 (37.3m) | 【选必二 晶体】【一化辞典】3.分子晶体与共价晶体 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=173
+- P174 (20.9m) | 【选必二 晶体】【一化辞典】4.金属键与金属晶体 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=174
+- P175 (28.6m) | 【选必二 晶体】【一化辞典】5.离子晶体 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=175
+- P176 (16.7m) | 【选必二 晶体】【一化辞典】6.过渡晶体与混合型晶体 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=176
+- P177 (34.2m) | 【选必二 晶体】【一化辞典】7.配位键与配合物 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=177
+- P178 (41.7m) | 【选必二 晶体】【考点精华】晶体密度计算题型 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=178
+
+### 4. 选必三 · 有机化学（直接覆盖必修二有机，跳过 P197 整活视频）
+- P180 (27.4m) | 【选必三 有机】【一化辞典】1.有机物的命名（烷+烯+炔） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=180
+- P181 (35.4m) | 【选必三 有机】【一化辞典】2.有机物的命名（烃的衍生物） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=181
+- P182 (29.5m) | 【选必三 有机】【一化辞典】3.有机物的命名（含苯环结构的有机物） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=182
+- P183 (44.4m) | 【选必三 有机】【一化辞典】4.研究有机化合物的一般方法 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=183
+- P184 (39.6m) | 【选必三 有机】【一化辞典】5.烯烃 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=184
+- P185 (24.5m) | 【选必三 有机】【一化辞典】6.炔烃 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=185
+- P186 (36.2m) | 【选必三 有机】【一化辞典】7.苯与芳香烃 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=186
+- P187 (43.6m) | 【选必三 有机】【一化辞典】8.卤代烃 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=187
+- P188 (57.4m) | 【选必三 有机】【一化辞典】9.烃的衍生物-醇 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=188
+- P189 (30.8m) | 【选必三 有机】【一化辞典】10.烃的衍生物-酚 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=189
+- P190 (45.5m) | 【选必三 有机】【一化辞典】11.烃的衍生物-醛 酮 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=190
+- P191 (55m) | 【选必三 有机】【一化词典】12.羧酸 酯 油脂 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=191
+- P192 (27.9m) | 【选必三 有机】【一化辞典】13.胺与酰胺 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=192
+- P193 (103.9m) | 【选必三 有机】【一化辞典】14.生物大分子：糖类+蛋白质+核酸 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=193
+- P194 (141.8m) | 【选必三 有机】【一化辞典】15.有机合成的碳骨架的构建与官能团引入 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=194
+- P195 (36.4m) | 【选必三 有机】【一化辞典】16.有机反应类型梳理-取代反应 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=195
+- P196 (30.9m) | 【选必三 有机】【一化辞典】17.有机反应类型梳理-加成反应 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=196
+- P198 (33.9m) | 【选必三 有机】【考点精华】含苯环结构的异构体判断（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=198
+- P199 (41.8m) | 【选必三 有机】【考点精华】有机物共线与共面问题（拔高/重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=199
+
+### 5. 选必一 · 化学反应原理（精准剪枝，坚决跳过 P131–P140 10h 离子平衡压轴图像！）
+- P90 (57.3m) | 【选必一 热效应】【一化辞典】1.焓变+反应热+热化学方程式+燃烧热（上） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=90
+- P91 (60.5m) | 【选必一 热效应】【一化辞典】2.焓变+反应热+热化学方程式+燃烧热（下） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=91
+- P92 (62.5m) | 【选必一 热效应】【一化辞典】3.反应热计算与盖斯定律（重要） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=92
+- P94 (66.1m) | 【选必一 反应速率】【一化辞典】1.基元反应+反应历程+活化能+催化剂+决速步 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=94
+- P95 (50.2m) | 【选必一 反应速率】【一化辞典】2.化学反应速率基本概念+阿伦尼乌斯公式 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=95
+- P96 (62.2m) | 【选必一 反应速率】【一化辞典】3.影响反应速率因素-浓度和压强效应 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=96
+- P97 (60m) | 【选必一 反应速率】【一化辞典】4.影响反应速率因素-温度与催化剂 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=97
+- P101 (34.3m) | 【选必一 反应速率】【考点精华】4.反应机理与能量关系图分析技巧【福建选择必考！】 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=101
+- P103 (49.2m) | 【选必一 化学平衡】【一化辞典】1.化学平衡状态与平衡标志（上） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=103
+- P104 (60.4m) | 【选必一 化学平衡】【一化辞典】2.化学平衡状态与平衡标志（下） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=104
+- P105 (84.2m) | 【选必一 化学平衡】【一化辞典】3.化学平衡常数 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=105
+- P106 (91.8m) | 【选必一 化学平衡】【一化辞典】4.化学平衡移动+勒夏特列原理 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=106
+- P107 (80m) | 【选必一 化学平衡】【一化辞典】5.化学平衡移动与转化率规律 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=107
+- P108 (101.9m) | 【选必一 化学平衡】【一化辞典】6.化学平衡图像题型 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=108
+- P114 (25.8m) | 【选必一 化学平衡】【考点精华】高考热点Kp计算题（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=114
+- P118 (76.6m) | 【选必一 离子平衡】【一化辞典】1.弱电解质的电离平衡 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=118
+- P119 (52.4m) | 【选必一 离子平衡】【一化辞典】2.电离平衡常数 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=119
+- P120 (110.6m) | 【选必一 离子平衡】【一化辞典】3.水的电离与溶液酸碱性 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=120
+- P121 (22.8m) | 【选必一 离子平衡】【一化辞典】pH计算-基础版 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=121
+- P124 (86.9m) | 【选必一 离子平衡】【一化辞典】6.酸碱中和滴定（上） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=124
+- P126 (88.4m) | 【选必一 离子平衡】【一化辞典】8.盐类水解基本概念 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=126
+- P127 (111.1m) | 【选必一 离子平衡】【一化辞典】9.盐类水解的规律与应用 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=127
+- P129 (78.2m) | 【选必一 离子平衡】【一化辞典】11.水溶液中的“三守恒” | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=129
+- P130 (119m) | 【选必一 离子平衡】【一化辞典】12.沉淀溶解平衡 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=130
+- P141 (78.9m) | 【选必一 电化学】【一化辞典】1.原电池基本概念 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=141
+- P142 (75.4m) | 【选必一 电化学】【一化辞典】2.原电池的电极反应式书写 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=142
+- P143 (90m) | 【选必一 电化学】【一化辞典】3.化学电源 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=143
+- P144 (70.8m) | 【选必一 电化学】【一化辞典】4.电解池基本概念 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=144
+- P145 (42.4m) | 【选必一 电化学】【一化辞典】5.电解池的电极反应式书写 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=145
+- P146 (86.7m) | 【选必一 电化学】【一化辞典】6.电解原理的应用 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=146
+- P147 (66m) | 【选必一 电化学】【一化辞典】7.金属的腐蚀与防护 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=147
+- P148 (43.2m) | 【选必一 电化学】【考点精华】原电池原理题型（中档） | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=148
+- P150 (31.5m) | 【选必一 原电池】【考点精华】二次电池题型【以题带课】 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=150
+- P151 (28.5m) | 【选必一 电化学】【一化辞典】2.惰性电极电解电解质溶液的四大类型 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=151
+- P152 (27.6m) | 【选必一 电化学】【考点精华】电解池电极反应式书写技巧【以题带课】 | https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=152
+
+---
+
+## 三、生物：一生儿全集（`BV1YC4y1o7E3`，全套辞典/实验 + 福建高频必考题型课，零偏移）
+
+- P4–P11 | 走进细胞 ~ 核酸 + 显微镜实验【✅已完结】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=11
 - P12 (20.6m) | 分子】9物质鉴定【实验】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=12
+- P13 (25m) | 分子】10蛋白质计算【考点】中档【以题带课：刷蛋白质分子量计算卡壳时看】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=13
 - P15 (16.7m) | 细胞】1细胞膜【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=15
 - P16 (33.4m) | 细胞】2细胞器核【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=16
 - P19 (33.1m) | 物质运输】1物质输入输出【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=19
+- P20 (25.6m) | 物质运输】2质壁分离和渗透装置【考点】中档【补回必看：B1-b与福建常考！】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=20
 - P22 (29.2m) | 细胞代谢】1酶【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=22
+- P23 (23.2m) | 细胞代谢】2酶【考点】中档-拔高【以题带课：酶曲线实验题卡壳时看】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=23
 - P24 (16.9m) | 细胞代谢】3ATP【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=24
 - P25 (27m) | 细胞代谢】4细胞呼吸【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=25
 - P28 (24.6m) | 细胞代谢】7光合作用【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=28
@@ -243,9 +267,11 @@
 - P56 (24.9m) | 遗传】12基因在染色体上【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=56
 - P57 (19.2m) | 遗传】13伴性遗传【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=57
 - P58 (28m) | 遗传】14伴性遗传重难点题型【考点】基础-中档 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=58
+- P59 (39.2m) | 遗传】15伴遗传图谱题【以题带课：遗传系谱图判断卡壳时看】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=59
 - P64 (25.3m) | 基因的本质】1DNA是主要遗传物质【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=64
 - P65 (28m) | 基因的本质】2DNA结构与复制【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=65
 - P66 (23.7m) | 基因的本质】3DNA结构和碱基计算【考点】基础-中档 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=66
+- P67 (24.4m) | 基因的本质】4DNA复制计算【以题带课：半保留复制标记计算卡壳时看】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=67
 - P68 (25.7m) | 基因的本质】5基因的表达【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=68
 - P69 (20.1m) | 基因的本质】6中心法则+基因与性状关系【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=69
 - P70 (24m) | 基因的本质】7基因表达重难点题型【考点】基础-中档 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=70
@@ -262,7 +288,8 @@
 - P91 (22.3m) | 神经调节】3神经系统分级调节和人脑高级功能【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=91
 - P92 (27.1m) | 神经调节】4膜电位机理及曲线分析【考点】中档-拔高 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=92
 - P93 (16.8m) | 神经调节】5指针偏转问题【考点】中档 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=93
-- P95 (24.1m) | 体液调节】1激素与内分泌系统 【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=95
+- P94 (24.8m) | 神经调节】6突触间传递题型总结【补回必看：福建神经大题高频实验！】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=94
+- P95 (24.1m) | 体液调节】1激素与内分泌系统【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=95
 - P96 (29.2m) | 体液调节】2激素调节的过程【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=96
 - P97 (24.3m) | 体液调节】3体液与神经调节【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=97
 - P98 (20.7m) | 体液调节】4激素调节题型【考点】基础-中档-拔高 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=98
@@ -296,14 +323,18 @@
 - P137 (23.6m) | 基因工程】4基因工程后三步【辞典】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=137
 - P138 (32.3m) | 基因工程】5基因工程重难点题型1【考点】中档-拔高 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=138
 - P139 (19.4m) | 基因工程】6基因工程重难点题型2【考点】中档-拔高 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=139
+- P140 (37.6m) | 基因工程】7PCR题型专题【补回必看：福建压轴大题年年必考PCR引物与酶切！】 | https://www.bilibili.com/video/BV1YC4y1o7E3/?p=140
 
-## 四、物理：北大学长跳跳《必修三系统课》（电场/恒定电流/电学实验/磁场，51 集 / ~28.8h）
-### 电场
-- 第1集 (47.2m) | 1.电荷量、元电荷、电荷守恒 | https://www.bilibili.com/video/BV1eZ4y1h7wi/
-- 第3集 (44.6m) | 3.库仑定律 | https://www.bilibili.com/video/BV1Xr4y1t7Xg/
-- 第4集 (47.3m) | 4.库仑力平衡问题【以题带课：刷觉醒卡受力分解时再1.5x补】 | https://www.bilibili.com/video/BV1VF411773F/
-- 第5集 (17.9m) | 5.三点电荷平衡问题【高频必看：两同夹异·两大夹小】 | https://www.bilibili.com/video/BV14U4y1m7vd/
-- 第7集 (26.2m) | 7.电场和电场强度 | https://www.bilibili.com/video/BV1hr4y1b786/
+---
+
+## 四、物理：北大学长跳跳《必修三系统课》+《选修系统课》（全套电学 + 寒假回炉备查）
+
+### 1. 电场（《必修三系统课》`BV1eZ4y1h7wi`，已补齐第 5、18、22 集短平快必考模型！）
+- 第1集 (47.2m) | 1.电荷量、元电荷、电荷守恒【✅已看】 | https://www.bilibili.com/video/BV1eZ4y1h7wi/
+- 第3集 (44.6m) | 3.库仑定律【✅已看】 | https://www.bilibili.com/video/BV1Xr4y1t7Xg/
+- 第4集 (47.3m) | 4.库仑力平衡问题【以题带课：刷觉醒卡受力分解/整体法时再1.5x补】 | https://www.bilibili.com/video/BV1VF411773F/
+- 第5集 (17.9m) | 5.三点电荷平衡问题【补回必看：两同夹异·两大夹小·近小远大】 | https://www.bilibili.com/video/BV14U4y1m7vd/
+- 第7集 (26.2m) | 7.电场和电场强度【✅已看】 | https://www.bilibili.com/video/BV1hr4y1b786/
 - 第8集 (35.2m) | 8.点电荷电场与场强叠加 | https://www.bilibili.com/video/BV1WY4y1t7V6/
 - 第10集 (35m) | 10.电场线与匀强电场 | https://www.bilibili.com/video/BV1E54y1Z76S/
 - 第11集 (44.9m) | 11.匀强场中的动力学分析 | https://www.bilibili.com/video/BV1hR4y1w7TK/
@@ -312,18 +343,23 @@
 - 第14集 (40.9m) | 14.电势 | https://www.bilibili.com/video/BV1LB4y1R7zW/
 - 第15集 (38.6m) | 15.电势差与等势面 | https://www.bilibili.com/video/BV1Hv4y1P7P2/
 - 第16集 (12m) | 16.电场所有概念融汇贯通 | https://www.bilibili.com/video/BV1nU4y127yA/
+- 第17集 (21m) | 17.列表法解等差等势面问题【以题带课】 | https://www.bilibili.com/video/BV1v3411V7gB/
+- 第18集 (11.8m) | 18.静电平衡与等势体【补回必看：仅12m，福建常考导体腔场强为0】 | https://www.bilibili.com/video/BV1JU4y127B2/
 - 第19集 (44.7m) | 19.电场功、能、势综合问题 | https://www.bilibili.com/video/BV1ha411j7Cp/
 - 第21集 (47.2m) | 21.电势差与场强的关系 | https://www.bilibili.com/video/BV1LT4y1B74m/
-- 第24集 (34.7m) | 24.电场线综合问题 | https://www.bilibili.com/video/BV1DY4y1V7Tu/
+- 第22集 (20.9m) | 22.三点法求场强【补回必看：匀强电场已知三点电势求场强经典模型】 | https://www.bilibili.com/video/BV1n94y1S7rX/
+- 第24集 (34.7m) | 24.电场线综合问题【1.5x速过/以题带课】 | https://www.bilibili.com/video/BV1DY4y1V7Tu/
 - 第26集 (31.6m) | 26.电场线+轨迹问题 | https://www.bilibili.com/video/BV1CB4y1D7kY/
-- 第28集 (33.3m) | 28.等量异种电荷电场分析 | https://www.bilibili.com/video/BV1VB4y1Q7hi/
-- 第29集 (30.3m) | 29.等量同种电荷电场分析 | https://www.bilibili.com/video/BV1o34y1L7CP/
+- 第28集 (33.3m) | 28.等量异种电荷电场分析【1.5x速过】 | https://www.bilibili.com/video/BV1VB4y1Q7hi/
+- 第29集 (30.3m) | 29.等量同种电荷电场分析【1.5x速过】 | https://www.bilibili.com/video/BV1o34y1L7CP/
 - 第30集 (28m) | 30.电容器 | https://www.bilibili.com/video/BV1DY4y1G7mE/
 - 第31集 (29.7m) | 31.电容器动态分析-基础篇 | https://www.bilibili.com/video/BV1ea411s7at/
 - 第33集 (41.9m) | 33.带电粒子在匀强场中的运动 | https://www.bilibili.com/video/BV1sT411G73N/
+- 第34集 (34.8m) | 34.示波器【以题带课：做P1卷Q14示波管计算卡壳时看】 | https://www.bilibili.com/video/BV1KY411T7RQ/
 - 第39集 (29.9m) | 39.φ-x图像 | https://www.bilibili.com/video/BV1FY4y1378Q/
 - 第40集 (21.4m) | 40.E-x图像 | https://www.bilibili.com/video/BV1YZ4y1v7is/
-### 恒定电流
+
+### 2. 恒定电流（《必修三系统课》）
 - 第41集 (26.6m) | 41.电流 | https://www.bilibili.com/video/BV1mT41177De/
 - 第42集 (17.4m) | 42.电流微观表达式 | https://www.bilibili.com/video/BV1LN4y1M7Gg/
 - 第43集 (29.8m) | 43.电阻 | https://www.bilibili.com/video/BV1BW4y117oh/
@@ -331,10 +367,12 @@
 - 第45集 (45.6m) | 45.电源与电动势 | https://www.bilibili.com/video/BV1CW4y117Rf/
 - 第46集 (33m) | 46.闭合电路欧姆定律-基础篇 | https://www.bilibili.com/video/BV1td4y1S7sm/
 - 第48集 (14m) | 48.路端电压-电流关系图像 | https://www.bilibili.com/video/BV1ma411M7ak/
+- 第49集 (43.2m) | 49.含电容器的电路分析【以题带课：解决含容闭合电路如P1卷Q6】 | https://www.bilibili.com/video/BV1TF411N7Ge/
 - 第50集 (27.4m) | 50.电路动态分析 | https://www.bilibili.com/video/BV15a411u7st/
-- 第52集 (41.1m) | 52.电动机 | https://www.bilibili.com/video/BV1wN4y1L7Kd/
-- 第53集 (34.7m) | 53.电源的功率与效率 | https://www.bilibili.com/video/BV1AV4y1j7K6/
-### 电学实验
+- 第52集 (41.1m) | 52.电动机【1.5x速过/以题带课】 | https://www.bilibili.com/video/BV1wN4y1L7Kd/
+- 第53集 (34.7m) | 53.电源的功率与效率【1.5x速过/以题带课】 | https://www.bilibili.com/video/BV1AV4y1j7K6/
+
+### 3. 电学实验（《必修三系统课》· 福建原始分绝对重仓！）
 - 第55集 (47.7m) | 55.常见仪器读数总结 | https://www.bilibili.com/video/BV1tU4y1Y75h/
 - 第56集 (30.9m) | 56.内外接选择 | https://www.bilibili.com/video/BV11S4y1x7dK/
 - 第57集 (49.2m) | 57.分压/限流选择 | https://www.bilibili.com/video/BV1GB4y187WP/
@@ -343,15 +381,47 @@
 - 第60集 (32.3m) | 60.多用电表-欧姆表原理 | https://www.bilibili.com/video/BV1gW4y1Y7mo/
 - 第61集 (52.9m) | 61.多用电表-步骤和读数 | https://www.bilibili.com/video/BV1XT411w77E/
 - 第62集 (19.7m) | 62.伏安法测电阻率 | https://www.bilibili.com/video/BV1AG4y1a7Ui/
+- 第63集 (21.9m) | 63.描绘小灯泡的伏安特性线-上【以题带课】 | https://www.bilibili.com/video/BV1zB4y157jf/
 - 第65集 (41.4m) | 65.伏安法测电源电动势及内阻 | https://www.bilibili.com/video/BV1SY4y1c7Dq/
-### 磁场
+
+### 4. 磁场（《必修三系统课》· 抓稳基础与仪器，坚决跳 77–82 放缩圆/旋转圆/叠加场压轴！）
 - 第66集 (24m) | 66.磁场、磁感线 | https://www.bilibili.com/video/BV13B4y1L7iG/
 - 第67集 (43.4m) | 67.安培定则 | https://www.bilibili.com/video/BV1KV4y1x78T/
 - 第68集 (26m) | 68.磁感应强度和安培力 | https://www.bilibili.com/video/BV1tS4y1W7F6/
 - 第69集 (35m) | 69.左手定则 | https://www.bilibili.com/video/BV1MG4y1Y7kQ/
 - 第70集 (35.2m) | 70.安培力的计算-基础篇 | https://www.bilibili.com/video/BV1VY4y1F7iG/
+- 第73集 (8.5m) | 73.环形电流问题【补回必看：仅8.5m】 | https://www.bilibili.com/video/BV1qD4y167jf/
 - 第74集 (32.3m) | 74.洛伦兹力 | https://www.bilibili.com/video/BV1WG4y167gY/
 - 第75集 (34.4m) | 75.带电粒子在匀强磁场中的运动 | https://www.bilibili.com/video/BV1DY4y1u7db/
 - 第76集 (39.6m) | 76.磁场轨迹问题-基础篇 | https://www.bilibili.com/video/BV1GV4y1p7mr/
 - 第83集 (52.1m) | 83.速度选择器、磁流体发电机和电磁流量计 | https://www.bilibili.com/video/BV1n14y1v7jN/
 - 第85集 (39.7m) | 85.质谱仪 | https://www.bilibili.com/video/BV1C14y1a7ot/
+
+### 5. 电磁感应 + 交变电流（跳跳《选修系统课》`BV1AL4y1P7wB` · 已全部补齐精确直达链接！跳双棒压轴）
+- 电磁1 (27.3m) | 1.磁通量-基础篇 | https://www.bilibili.com/video/BV1MD4y177k2/
+- 电磁3 (23.4m) | 3.感应电流产生的条件 | https://www.bilibili.com/video/BV1Pd4y1a7u4/
+- 电磁4 (43.8m) | 4.楞次定律-基础篇 | https://www.bilibili.com/video/BV1144y1o7DT/
+- 电磁7 (28.2m) | 7.法拉第电磁感应定律 | https://www.bilibili.com/video/BV1oG4y127Fb/
+- 电磁8 (50.9m) | 8.感生电动势 | https://www.bilibili.com/video/BV1uG4y1m7QD/
+- 电磁9 (40.4m) | 9.动生电动势 | https://www.bilibili.com/video/BV1q14y137FD/
+- 电磁10 (34.5m) | 10.感应电动势+电路分析 | https://www.bilibili.com/video/BV1tg411x7fT/
+- 电磁12 (32.6m) | 12.无外力单棒 | https://www.bilibili.com/video/BV1Y14y1g711/
+- 电磁13 (40.6m) | 13.恒力单棒 | https://www.bilibili.com/video/BV19R4y1m7dR/
+- 电磁15 (41.3m) | 15.单棒求焦耳热（顺带打通功能关系） | https://www.bilibili.com/video/BV1a8411P7cx/
+- 电磁16 (32.6m) | 16.单棒求电荷量、位移 | https://www.bilibili.com/video/BV1ov4y1v7XP/
+- 电磁17 (39.3m) | 17.动量定理求单棒电荷量、位移、时间【以题带课】 | https://www.bilibili.com/video/BV1YY4y1f7Kf/
+- 电磁30 (23.5m) | 30.排除法搞定i-t图像问题 | https://www.bilibili.com/video/BV19T411X7P6/
+- 电磁33 (34m) | 33.串并联电路自感分析 | https://www.bilibili.com/video/BV1Pj411T7H7/
+- 交流1 (32.7m) | 1.正/余弦交流电 | https://www.bilibili.com/video/BV1zM411P7dZ/
+- 交流2 (25.9m) | 2.交流电i-t图-基础篇 | https://www.bilibili.com/video/BV1pR4y1B7Ub/
+- 交流5 (49.7m) | 5.交流电的四值（峰值/有效值/平均值/瞬时值） | https://www.bilibili.com/video/BV1q54y1P7go/
+- 交流9 (25.4m) | 9.变压器的构造和性质 | https://www.bilibili.com/video/BV1fs4y1b7Fq/
+- 交流15 (29.8m) | 15.带变压器的电路动态分析 | https://www.bilibili.com/video/BV15g4y1E7jQ/
+- 交流16 (46.7m) | 16.远距离输电 | https://www.bilibili.com/video/BV1D54y1u7Rc/
+
+### 6. 寒假回炉备查直达库（热学 + 光学 + 近代物理 + 机械波 + 动量，配合《解题觉醒》按需点看！）
+- 热学核心：理想气体状态方程(https://www.bilibili.com/video/BV1BM411g7Ce/) | 热一律综合(https://www.bilibili.com/video/BV12a4y1g7RM/) | 气体图像基础(https://www.bilibili.com/video/BV1bh4y1b7vL/) | 气缸求解pTV(https://www.bilibili.com/video/BV1co4y1w7s3/) | 液柱核心公式(https://www.bilibili.com/video/BV1Qc411w7ff/)
+- 光学核心：反射与折射(https://www.bilibili.com/video/BV12c411W7rA/) | 玻璃砖三棱镜(https://www.bilibili.com/video/BV1Ns4y1m7zw/) | 全反射(https://www.bilibili.com/video/BV1Ns4y127Qa/) | 双缝干涉(https://www.bilibili.com/video/BV1ac411n7Py/)
+- 原子物理：光电效应(https://www.bilibili.com/video/BV16c411A7xq/) | 玻尔能级跃迁(https://www.bilibili.com/video/BV1Au411x7nS/) | 衰变半衰期(https://www.bilibili.com/video/BV1rk4y1W7ee/) | 四种核反应(https://www.bilibili.com/video/BV1JX4y1877e/) | 质能方程(https://www.bilibili.com/video/BV1im4y1i74S/)
+- 机械波核心：波的产生传播(https://www.bilibili.com/video/BV1W84y1w7pK/) | 波形图(https://www.bilibili.com/video/BV1yX4y1Z7jr/) | 同侧法(https://www.bilibili.com/video/BV1Lg4y1x7oB/) | 波形图+振动图(https://www.bilibili.com/video/BV1ak4y147TZ/)
+- 动量核心：动量定理冲量(https://www.bilibili.com/video/BV1At4y187H4/) | 动量守恒上(https://www.bilibili.com/video/BV1nG411x7N1/) | 动量守恒下(https://www.bilibili.com/video/BV1zr4y1M7BD/) | 碰撞分类核心方程(https://www.bilibili.com/video/BV1Nr4y1u7tH/)
