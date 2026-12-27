@@ -301,6 +301,8 @@
 ### 电场
 - 第1集 (47.2m) | 1.电荷量、元电荷、电荷守恒 | https://www.bilibili.com/video/BV1eZ4y1h7wi/
 - 第3集 (44.6m) | 3.库仑定律 | https://www.bilibili.com/video/BV1Xr4y1t7Xg/
+- 第4集 (47.3m) | 4.库仑力平衡问题【以题带课：刷觉醒卡受力分解时再1.5x补】 | https://www.bilibili.com/video/BV1VF411773F/
+- 第5集 (17.9m) | 5.三点电荷平衡问题【高频必看：两同夹异·两大夹小】 | https://www.bilibili.com/video/BV14U4y1m7vd/
 - 第7集 (26.2m) | 7.电场和电场强度 | https://www.bilibili.com/video/BV1hr4y1b786/
 - 第8集 (35.2m) | 8.点电荷电场与场强叠加 | https://www.bilibili.com/video/BV1WY4y1t7V6/
 - 第10集 (35m) | 10.电场线与匀强电场 | https://www.bilibili.com/video/BV1E54y1Z76S/
