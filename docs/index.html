@@ -193,7 +193,7 @@
 <div class="modal-mask" id="dashModal" onclick="if(event.target===this)toggleModal(false)">
   <div class="modal">
     <div class="modal-hd">
-      <h2>📊 Day 9（2026-12-26）六科原规划 vs 实际双轨进度 & 预计追平时间</h2>
+      <h2>📊 Day 10（2026-12-27）六科原规划 vs 实际双轨进度（已启用双核交替减负模式）</h2>
       <button class="btn" onclick="toggleModal(false)">关闭</button>
     </div>
     <div id="dashBody"></div>
@@ -324,7 +324,7 @@ const SUBJECTS = [
   },
   {
     id: "physics", icon: "⚡", name: "物理", goal: "68–72 / 100",
-    plan: 16, actual: 11, eta: "本周末 3.5h 追平",
+    plan: 16, actual: 12, eta: "本周双核追回",
     note: "福建原始分1分=1分！单线推进：电学(重仓实验) → 寒假满分收割热光原+力学基础",
     tree: {
       t: "⚡ 物理全考点 (福建原始分 68–72)", s: "root", sub: "原规划16% · 实际11% · 欠库仑/场强觉醒题",
@@ -332,7 +332,7 @@ const SUBJECTS = [
         { t: "1. 静电场 (主线进行中)", s: "active", sub: "跳跳1–40集精选 · 考P1必做题", c: [
           { t: "电荷守恒与库仑定律", s: "done", sub: "第1,3集已看 · 急补觉醒!", url: "https://www.bilibili.com/video/BV1eZ4y1h7wi/", c: [
             { t: "元电荷 / 起电方式 / 接触平分电量 (第1集✅)", s: "done", url: "https://www.bilibili.com/video/BV1eZ4y1h7wi/" },
-            { t: "库仑定律 F=kq1q2/r² 与静态平衡 (第3集✅)", s: "done", url: "https://www.bilibili.com/video/BV1Xr4y1t7Xg/" }
+            { t: "库仑定律 F=kq1q2/r² (第3集✅) + 三点电荷平衡 (第5集🔥)", s: "active", url: "https://www.bilibili.com/video/BV14U4y1m7vd/" }
           ]},
           { t: "场强、电势与功能关系", s: "active", sub: "🔥 第7集已看 · 下接第8/10集", url: "https://www.bilibili.com/video/BV1WY4y1t7V6/", c: [
             { t: "电场强度定义与点电荷场强 (第7集✅)", s: "done", url: "https://www.bilibili.com/video/BV1hr4y1b786/" },
@@ -459,56 +459,56 @@ const SUBJECTS = [
             { t: "⛔ 调研砍枝：跳P45铝老课 / P60,62硫杂项 / P73硅", s: "skip" }
           ]}
         ]},
-        { t: "3. 选必二 · 物质结构与晶体", s: "core", sub: "★★★ 福建提分最快金矿 (仅12h)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=152", c: [
-          { t: "原子结构与电离能", s: "core", sub: "P152–P157", c: [
+        { t: "3. 选必二 · 物质结构与晶体", s: "core", sub: "★★★ 福建提分最快金矿 (仅12.5h)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=153", c: [
+          { t: "原子结构与电离能", s: "core", sub: "P153–P158", c: [
             { t: "能级排布式 / 价电子轨道表示式（Cr/Cu特例）", s: "core" },
             { t: "第一电离能反常（ⅡA>ⅢA, ⅤA>ⅥA）与电负性", s: "core" }
           ]},
-          { t: "分子空间构型与作用力", s: "core", sub: "P161–P169", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=163", c: [
+          { t: "分子空间构型与作用力", s: "core", sub: "P162–P170", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=164", c: [
             { t: "σ键与π键计数 / 键长键能键角比较", s: "core" },
             { t: "VSEPR 模型 / sp,sp2,sp3 杂化 / 大π键", s: "core" },
             { t: "分子极性 / 氢键对熔沸点溶解度影响 / 手性碳", s: "core" }
           ]},
-          { t: "晶体与配合物计算", s: "core", sub: "P170–P177", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=171", c: [
+          { t: "晶体与配合物计算", s: "core", sub: "P171–P178", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=172", c: [
             { t: "四大晶体类型判别与熔沸点比较规则", s: "core" },
             { t: "配位键与配合物（配位数/内界外界）", s: "core" },
-            { t: "晶胞均摊法 + 晶体密度计算 ρ=ZM/(NA·V)", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=177" }
+            { t: "晶胞均摊法 + 晶体密度计算 ρ=ZM/(NA·V)", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=178" }
           ]}
         ]},
-        { t: "4. 选必三 · 有机化学", s: "core", sub: "★★★ 福建必考15分大题 (14.8h)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=179", c: [
-          { t: "命名、烃与卤代烃", s: "core", sub: "P179–P186", c: [
+        { t: "4. 选必三 · 有机化学", s: "core", sub: "★★★ 福建必考15分大题 (14.8h)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=180", c: [
+          { t: "命名、烃与卤代烃", s: "core", sub: "P180–P187", c: [
             { t: "系统命名法 / 质谱红外核磁氢谱定结构", s: "core" },
             { t: "烯烃加成/加聚 / 苯环定位 / 卤代烃水解与消去", s: "core" }
           ]},
-          { t: "烃的衍生物与官能团转化", s: "core", sub: "P187–P192", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=187", c: [
+          { t: "烃的衍生物与官能团转化", s: "core", sub: "P188–P193", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=188", c: [
             { t: "醇（催化氧化/消去）/ 酚（酸性/浓溴水/FeCl3）", s: "core" },
             { t: "醛酮（银镜/新制Cu(OH)2）/ 羧酸酯（酯化/水解）", s: "core" },
             { t: "胺与酰胺 / 糖类油脂蛋白质生物大分子", s: "core" }
           ]},
-          { t: "有机推断与高频小题", s: "core", sub: "P193–P198", c: [
+          { t: "有机推断与高频小题", s: "core", sub: "P194–P199", c: [
             { t: "反应类型判断 / 碳骨架构建与官能团保护", s: "core" },
-            { t: "含苯环限定条件同分异构体数目 + 共线共面", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=197" }
+            { t: "含苯环限定条件同分异构体数目 + 共线共面", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=198" }
           ]}
         ]},
-        { t: "5. 选必一 · 化学反应原理", s: "core", sub: "★★ 精准剪枝 · 砍10h压轴图", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=89", c: [
-          { t: "热化学与反应速率", s: "core", sub: "P89–91, P93–96", c: [
+        { t: "5. 选必一 · 化学反应原理", s: "core", sub: "★★ 精准剪枝 · 砍10h压轴图", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=90", c: [
+          { t: "热化学与反应速率", s: "core", sub: "P90–92, P94–97, P101", c: [
             { t: "焓变 ΔH 键能计算 / 盖斯定律 / 燃烧热", s: "core" },
-            { t: "活化能能垒图 / 决速步 / 浓度压强温度催化剂影响", s: "core" }
+            { t: "活化能能垒图 / 决速步(P101) / 浓度压强温度催化剂影响", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=101" }
           ]},
-          { t: "化学平衡与 Kp 计算", s: "core", sub: "★★★ 必考大题 (P102–107,113)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=104", c: [
+          { t: "化学平衡与 Kp 计算", s: "core", sub: "★★★ 必考大题 (P103–108,114)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=105", c: [
             { t: "平衡标志判定 / 勒夏特列原理与转化率规律", s: "core" },
-            { t: "三段式求平衡常数 Kc 与分压平衡常数 Kp", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=113" }
+            { t: "三段式求平衡常数 Kc 与分压平衡常数 Kp", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=114" }
           ]},
-          { t: "电化学（原电池+电解池）", s: "core", sub: "★★★ 福建必考 (P140–147,150)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=140", c: [
+          { t: "电化学（原电池+电解池）", s: "core", sub: "★★★ 福建必考 (P141–148,151)", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=141", c: [
             { t: "正负极/阴阳极判定 + 离子交换膜迁移方向", s: "core" },
             { t: "新情境电极反应式配平（酸/碱/熔融介质）", s: "core" },
             { t: "电解四大类型 / 金属电化学腐蚀与防护", s: "core" }
           ]},
-          { t: "水溶液离子平衡核心", s: "core", sub: "P117–129精选", c: [
+          { t: "水溶液离子平衡核心", s: "core", sub: "P118–130精选", c: [
             { t: "弱电解质电离 Ka / 水的电离 Kw / 基础 pH", s: "core" },
             { t: "酸碱中和滴定指示剂与误差 / 盐类水解与三大守恒", s: "core" },
-            { t: "★★★ Ksp 沉淀溶解平衡与化工调 pH 除杂计算 (P129)", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=129" },
-            { t: "⛔ 坚决砍掉：P130–P139 10h分布分数/滴定压轴曲线", s: "skip" }
+            { t: "★★★ Ksp 沉淀溶解平衡与化工调 pH 除杂计算 (P130)", s: "core", url: "https://www.bilibili.com/video/BV1Qi4y1R7tW/?p=130" },
+            { t: "⛔ 坚决砍掉：P131–P140 10h分布分数/滴定压轴曲线", s: "skip" }
           ]}
         ]},
         { t: "6. 福建大题套路 (二轮专项)", s: "normal", sub: "化工流程 + 实验制备", c: [
@@ -526,7 +526,7 @@ const SUBJECTS = [
   },
   {
     id: "bio", icon: "🧬", name: "生物", goal: "赋分 82+ (卷面75+)",
-    plan: 22, actual: 14, eta: "本周末 2h 追平",
+    plan: 22, actual: 15, eta: "本周稳步追回",
     note: "0基础逆袭头号主力！重仓代谢+稳态+生态+选必三(占70%分值)，死背课本黑体字原话",
     tree: {
       t: "🧬 生物全考点 (卷75+ → 赋分82+)", s: "root", sub: "原规划22% · 实际14% · 停5天今晚必破P12!",
@@ -652,10 +652,10 @@ const SUBJECTS = [
   },
   {
     id: "english", icon: "🔤", name: "英语", goal: "85–95 / 150",
-    plan: 15, actual: 15, eta: "已同步 · 今晚冲9连",
+    plan: 17, actual: 17, eta: "已同步 · 10连胜 🏆",
     note: "全科最稳压舱石！前30天校内1.5h墨墨不断链，第31天起切入50m词+40m阅读/作文模板变现",
     tree: {
-      t: "🔤 英语全考点 (目标 85–95)", s: "root", sub: "原规划15% · 实际15% · 🏆 连续8天不断链!",
+      t: "🔤 英语全考点 (目标 85–95)", s: "root", sub: "原规划17% · 实际17% · 🏆 连续10天不断链!",
       c: [
         { t: "1. 词汇地基 (Day 1–30 主攻)", s: "active", sub: "★★★ 校内1.5h墨墨绝不断链", c: [
           { t: "高考 3500 高频核心词", s: "active", sub: "已稳连8天 · 控每日新词防爆池", c: [
