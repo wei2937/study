@@ -37,7 +37,7 @@
 ### 2. 解三角形（必看 4 集；跳 P83 多三角形拔高、P84 奔驰定理）
 - P79 (32m) | 解三角形】1正余弦定理基础（易）【✅已看】 | https://www.bilibili.com/video/BV147411K7xu/?p=79
 - P80 (25m) | 解三角形】2角形解个数与测量（中档）【✅已看】 | https://www.bilibili.com/video/BV147411K7xu/?p=80
-- P81 (35m) | 解三角形】3边角化简（中档） | https://www.bilibili.com/video/BV147411K7xu/?p=81
+- P81 (35m) | 解三角形】3边角化简（中档）【✅已看】 | https://www.bilibili.com/video/BV147411K7xu/?p=81
 - P82 (24.2m) | 解三角形】4最值范围问题（中档-拔高） | https://www.bilibili.com/video/BV147411K7xu/?p=82
 
 ### 3. 数列（必看 10 集；跳 P159–161 必做十题拔高）

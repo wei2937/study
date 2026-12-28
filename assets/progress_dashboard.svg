@@ -44,16 +44,16 @@
 
   <rect x="0" y="0" width="920" height="660" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
   <text x="26" y="36" class="h-title">2027 福建高考 · 六科一轮主干双轨进度看板</text>
-  <text x="26" y="57" class="h-sub">更新：2026-12-27 (周日) · Day 10 / 60 · 全科均值：原规划 23.5% vs 实际 19.5%（总偏差 -4.0%）</text>
+  <text x="26" y="57" class="h-sub">更新：2026-12-28 (周一) · Day 11 / 60 · 全科均值：原规划 24% vs 实际 20.7%（总偏差 -3.3%）</text>
 
   <rect x="572" y="18" width="102" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
-  <text x="623" y="36" text-anchor="middle" class="pill-txt" fill="#fca5a5">质检 24 天</text>
+  <text x="623" y="36" text-anchor="middle" class="pill-txt" fill="#fca5a5">质检 23 天</text>
 
   <rect x="684" y="18" width="102" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
-  <text x="735" y="36" text-anchor="middle" class="pill-txt" fill="#93c5fd">寒假 33 天</text>
+  <text x="735" y="36" text-anchor="middle" class="pill-txt" fill="#93c5fd">寒假 32 天</text>
 
   <rect x="796" y="18" width="102" height="28" rx="14" fill="#1e293b" stroke="#334155"/>
-  <text x="847" y="36" text-anchor="middle" class="pill-txt" fill="#86efac">高考 162 天</text>
+  <text x="847" y="36" text-anchor="middle" class="pill-txt" fill="#86efac">高考 161 天</text>
 
   <rect x="26" y="72" width="868" height="28" rx="8" fill="#0f172a" stroke="#1e293b"/>
   <rect x="42" y="82" width="18" height="8" rx="4" fill="url(#planGrad)"/>
@@ -75,48 +75,48 @@
   <rect x="196" y="127" width="196" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
   <text x="614" y="136" class="pct-plan">48%</text>
   <rect x="196" y="147" width="408" height="12" rx="6" fill="#0f172a"/>
-  <rect x="196" y="147" width="188" height="12" rx="6" fill="url(#warnGrad)"/>
-  <text x="614" y="157" class="pct-act">46%</text>
+  <rect x="196" y="147" width="196" height="12" rx="6" fill="url(#okGrad)"/>
+  <text x="614" y="157" class="pct-act">48%</text>
   <line x1="392" y1="125" x2="392" y2="162" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
-  <text x="156" y="176" class="desc">模块1–2全清，周一晚看P81边角化简</text>
-  <rect x="656" y="125" width="86" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
-  <text x="699" y="141" text-anchor="middle" class="pill-txt" fill="#fcd34d">落后 -2%</text>
+  <text x="156" y="176" class="desc">P81边角化简看完！周二刷模块3，仅差P82收官</text>
+  <rect x="656" y="125" width="86" height="24" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="699" y="141" text-anchor="middle" class="pill-txt" fill="#6ee7b7">同步 ±0%</text>
   <text x="756" y="135" class="eta-lbl">预计追平</text>
-  <text x="756" y="154" class="eta-val">周二校内追平</text>
+  <text x="756" y="154" class="eta-ok">已追平 🏆</text>
   <rect x="26" y="196" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
   <text x="42" y="224" class="subj-name">物理</text>
   <text x="42" y="244" class="subj-goal">目标：68–72 / 100</text>
   <text x="156" y="220" class="track-lbl">原规划</text>
   <text x="156" y="240" class="track-lbl">实际做</text>
   <rect x="196" y="211" width="408" height="10" rx="5" fill="#0f172a"/>
-  <rect x="196" y="211" width="65" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
-  <text x="614" y="220" class="pct-plan">16%</text>
+  <rect x="196" y="211" width="69" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="220" class="pct-plan">17%</text>
   <rect x="196" y="231" width="408" height="12" rx="6" fill="#0f172a"/>
-  <rect x="196" y="231" width="49" height="12" rx="6" fill="url(#warnGrad)"/>
-  <text x="614" y="241" class="pct-act">12%</text>
-  <line x1="261" y1="209" x2="261" y2="246" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
-  <text x="156" y="260" class="desc">今晚补第5集三点电荷，周一2h刷觉醒</text>
+  <rect x="196" y="231" width="57" height="12" rx="6" fill="url(#warnGrad)"/>
+  <text x="614" y="241" class="pct-act">14%</text>
+  <line x1="265" y1="209" x2="265" y2="246" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+  <text x="156" y="260" class="desc">校内觉醒已刷完，周二晚接第8集场强叠加</text>
   <rect x="656" y="209" width="86" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
-  <text x="699" y="225" text-anchor="middle" class="pill-txt" fill="#fcd34d">落后 -4%</text>
+  <text x="699" y="225" text-anchor="middle" class="pill-txt" fill="#fcd34d">落后 -3%</text>
   <text x="756" y="219" class="eta-lbl">预计追平</text>
-  <text x="756" y="238" class="eta-val">本周双核追回</text>
+  <text x="756" y="238" class="eta-val">本周双核追平</text>
   <rect x="26" y="280" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
   <text x="42" y="308" class="subj-name">化学</text>
   <text x="42" y="328" class="subj-goal">目标：赋分 78+ (卷68+)</text>
   <text x="156" y="304" class="track-lbl">原规划</text>
   <text x="156" y="324" class="track-lbl">实际做</text>
   <rect x="196" y="295" width="408" height="10" rx="5" fill="#0f172a"/>
-  <rect x="196" y="295" width="94" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
-  <text x="614" y="304" class="pct-plan">23%</text>
+  <rect x="196" y="295" width="98" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="304" class="pct-plan">24%</text>
   <rect x="196" y="315" width="408" height="12" rx="6" fill="#0f172a"/>
-  <rect x="196" y="315" width="69" height="12" rx="6" fill="url(#lagGrad)"/>
-  <text x="614" y="325" class="pct-act">17%</text>
-  <line x1="290" y1="293" x2="290" y2="330" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
-  <text x="156" y="344" class="desc">周一整块刷钠基础题 + C1-b纯氧还7题</text>
-  <rect x="656" y="293" width="86" height="24" rx="12" fill="#450a0a" stroke="#ef4444" stroke-width="1"/>
-  <text x="699" y="309" text-anchor="middle" class="pill-txt" fill="#fca5a5">落后 -6%</text>
+  <rect x="196" y="315" width="78" height="12" rx="6" fill="url(#warnGrad)"/>
+  <text x="614" y="325" class="pct-act">19%</text>
+  <line x1="294" y1="293" x2="294" y2="330" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+  <text x="156" y="344" class="desc">校内钠题已刷，探底全对，下接P26碳酸钠</text>
+  <rect x="656" y="293" width="86" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
+  <text x="699" y="309" text-anchor="middle" class="pill-txt" fill="#fcd34d">落后 -5%</text>
   <text x="756" y="303" class="eta-lbl">预计追平</text>
-  <text x="756" y="322" class="eta-val">约 4 天追平</text>
+  <text x="756" y="322" class="eta-val">约 3 天追平</text>
   <rect x="26" y="364" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
   <text x="42" y="392" class="subj-name">生物</text>
   <text x="42" y="412" class="subj-goal">目标：赋分 82+ (卷75+)</text>
@@ -129,11 +129,11 @@
   <rect x="196" y="399" width="61" height="12" rx="6" fill="url(#lagGrad)"/>
   <text x="614" y="409" class="pct-act">15%</text>
   <line x1="286" y1="377" x2="286" y2="414" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
-  <text x="156" y="428" class="desc">今晚破冰P12物质鉴定，周一晚接P15细胞膜</text>
+  <text x="156" y="428" class="desc">周二晚排第1顺位+拿红笔圈书看P15细胞膜</text>
   <rect x="656" y="377" width="86" height="24" rx="12" fill="#450a0a" stroke="#ef4444" stroke-width="1"/>
   <text x="699" y="393" text-anchor="middle" class="pill-txt" fill="#fca5a5">落后 -7%</text>
   <text x="756" y="387" class="eta-lbl">预计追平</text>
-  <text x="756" y="406" class="eta-val">本周稳步追回</text>
+  <text x="756" y="406" class="eta-val">红笔圈书追回</text>
   <rect x="26" y="448" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
   <text x="42" y="476" class="subj-name">语文</text>
   <text x="42" y="496" class="subj-goal">目标：95–100 / 150</text>
@@ -146,27 +146,27 @@
   <rect x="196" y="483" width="41" height="12" rx="6" fill="url(#warnGrad)"/>
   <text x="614" y="493" class="pct-act">10%</text>
   <line x1="257" y1="461" x2="257" y2="498" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
-  <text x="156" y="512" class="desc">周一校内恢复15m必背古诗文默写与实词</text>
+  <text x="156" y="512" class="desc">瞄准默写0分+作文30+分：明早动笔默写劝学</text>
   <rect x="656" y="461" width="86" height="24" rx="12" fill="#451a03" stroke="#f59e0b" stroke-width="1"/>
   <text x="699" y="477" text-anchor="middle" class="pill-txt" fill="#fcd34d">落后 -5%</text>
   <text x="756" y="471" class="eta-lbl">预计追平</text>
-  <text x="756" y="490" class="eta-val">周一即恢复</text>
+  <text x="756" y="490" class="eta-val">周二正式动笔</text>
   <rect x="26" y="532" width="868" height="74" rx="11" fill="url(#cardBg)" stroke="#24324a" stroke-width="1"/>
   <text x="42" y="560" class="subj-name">英语</text>
   <text x="42" y="580" class="subj-goal">目标：85–95 / 150</text>
   <text x="156" y="556" class="track-lbl">原规划</text>
   <text x="156" y="576" class="track-lbl">实际做</text>
   <rect x="196" y="547" width="408" height="10" rx="5" fill="#0f172a"/>
-  <rect x="196" y="547" width="69" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
-  <text x="614" y="556" class="pct-plan">17%</text>
+  <rect x="196" y="547" width="73" height="10" rx="5" fill="url(#planGrad)" opacity="0.88"/>
+  <text x="614" y="556" class="pct-plan">18%</text>
   <rect x="196" y="567" width="408" height="12" rx="6" fill="#0f172a"/>
-  <rect x="196" y="567" width="69" height="12" rx="6" fill="url(#okGrad)"/>
-  <text x="614" y="577" class="pct-act">17%</text>
-  <line x1="265" y1="545" x2="265" y2="582" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
-  <text x="156" y="596" class="desc">墨墨滚词连续10天不断链！全科最稳压舱石</text>
+  <rect x="196" y="567" width="73" height="12" rx="6" fill="url(#okGrad)"/>
+  <text x="614" y="577" class="pct-act">18%</text>
+  <line x1="269" y1="545" x2="269" y2="582" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="2.5,2" opacity="0.85"/>
+  <text x="156" y="596" class="desc">11连胜(1500词)！周二起65m词+25m主谓宾拆句</text>
   <rect x="656" y="545" width="86" height="24" rx="12" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
   <text x="699" y="561" text-anchor="middle" class="pill-txt" fill="#6ee7b7">同步 ±0%</text>
   <text x="756" y="555" class="eta-lbl">预计追平</text>
-  <text x="756" y="574" class="eta-ok">已同步 · 10连胜</text>
-  <text x="26" y="642" class="h-sub">2027 福建新高考（物理类）一轮进度追踪 · 目标 520–535（双核交替减负推进）</text>
+  <text x="756" y="574" class="eta-ok">已同步 · 11连胜</text>
+  <text x="26" y="642" class="h-sub">2027 福建新高考（物理类）一轮进度追踪 · 目标 520–535（双核交替 + 英语1500词拆句激活）</text>
 </svg>
