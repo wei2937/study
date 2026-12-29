@@ -193,7 +193,7 @@
 <div class="modal-mask" id="dashModal" onclick="if(event.target===this)toggleModal(false)">
   <div class="modal">
     <div class="modal-hd">
-      <h2>📊 Day 11（2026-12-28）六科双轨进度（X光探底校准 · 激活英语1500词）</h2>
+      <h2>📊 Day 12（2026-12-29）六科双轨进度（英语扒马甲破冰 · 数学模块1-3全清）</h2>
       <button class="btn" onclick="toggleModal(false)">关闭</button>
     </div>
     <div id="dashBody"></div>
@@ -205,10 +205,10 @@
 const SUBJECTS = [
   {
     id: "math", icon: "📐", name: "数学", goal: "105–110 / 150",
-    plan: 48, actual: 48, eta: "已追平 🏆",
+    plan: 50, actual: 50, eta: "已追平 🏆",
     note: "新高考Ⅰ卷19题模式：抓前115分基础中档，圆锥/导数/19题只抢第(1)问+步骤分",
     tree: {
-      t: "📐 数学全考点 (目标 105–110)", s: "root", sub: "原规划48% · 实际46% · 差P81-82",
+      t: "📐 数学全考点 (目标 105–110)", s: "root", sub: "原规划50% · 实际50% · 模块1-3全清，仅差P82",
       c: [
         { t: "1. 前期基础模块", s: "done", sub: "已有底子 · 二轮保满分", c: [
           { t: "集合与常用逻辑用语", s: "done", sub: "★ 送分必拿", c: [
@@ -253,7 +253,7 @@ const SUBJECTS = [
             { t: "三角形解的个数判定与测量应用", s: "done" }
           ]},
           { t: "边角化简与最值范围", s: "active", sub: "🔥 P81–P82 今晚收官 → 考M1", url: "https://www.bilibili.com/video/BV147411K7xu/?p=81", c: [
-            { t: "边角混合齐次化简 & 射影定理 (P81✅ 已看完!)", s: "done", url: "https://www.bilibili.com/video/BV147411K7xu/?p=81" },
+            { t: "边角混合齐次化简 & 射影定理 (P81✅ 模块3已刷完!)", s: "done", url: "https://www.bilibili.com/video/BV147411K7xu/?p=81" },
             { t: "锐角三角形角范围限制 + 均值不等式求最值", s: "active", url: "https://www.bilibili.com/video/BV147411K7xu/?p=82" },
             { t: "⛔ 跳过 P83多三角形压轴 / P84奔驰定理", s: "skip" }
           ]}
@@ -324,7 +324,7 @@ const SUBJECTS = [
   },
   {
     id: "physics", icon: "⚡", name: "物理", goal: "68–72 / 100",
-    plan: 17, actual: 14, eta: "本周双核追平",
+    plan: 18, actual: 14, eta: "本周双核追平",
     note: "福建原始分1分=1分！单线推进：电学(重仓实验) → 寒假满分收割热光原+力学基础",
     tree: {
       t: "⚡ 物理全考点 (福建原始分 68–72)", s: "root", sub: "原规划16% · 实际11% · 欠库仑/场强觉醒题",
@@ -421,7 +421,7 @@ const SUBJECTS = [
   },
   {
     id: "chem", icon: "🧪", name: "化学", goal: "赋分 78+ (卷面68+)",
-    plan: 24, actual: 19, eta: "约 3 天追平",
+    plan: 25, actual: 19, eta: "周三测C1-b 7题",
     note: "福建赋分极卷！保基础选择准确率，重仓【选必二物构+选必三有机+原理Kp/电化学/Ksp】，砍掉10h离子图像",
     tree: {
       t: "🧪 化学全考点 (卷68+ → 赋分78+)", s: "root", sub: "原规划23% · 实际17% · P25已看未刷题",
@@ -526,7 +526,7 @@ const SUBJECTS = [
   },
   {
     id: "bio", icon: "🧬", name: "生物", goal: "赋分 82+ (卷面75+)",
-    plan: 22, actual: 15, eta: "本周稳步追回",
+    plan: 23, actual: 16, eta: "周三晚看P15",
     note: "0基础逆袭头号主力！重仓代谢+稳态+生态+选必三(占70%分值)，死背课本黑体字原话",
     tree: {
       t: "🧬 生物全考点 (卷75+ → 赋分82+)", s: "root", sub: "原规划22% · 实际14% · 停5天今晚必破P12!",
@@ -614,7 +614,7 @@ const SUBJECTS = [
   },
   {
     id: "chinese", icon: "📖", name: "语文", goal: "95–100 / 150",
-    plan: 15, actual: 10, eta: "明早 30m 追平",
+    plan: 17, actual: 10, eta: "🚨 周三早必补劝学",
     note: "75→95最大捡漏+20分！一轮极简用手头两本书：15m古诗文+周日作文骨架，1.20质检后接套卷",
     tree: {
       t: "📖 语文全考点 (75 → 95–100)", s: "root", sub: "原规划15% · 实际10% · 今晚恢复15m",
@@ -652,10 +652,10 @@ const SUBJECTS = [
   },
   {
     id: "english", icon: "🔤", name: "英语", goal: "85–95 / 150",
-    plan: 18, actual: 18, eta: "已同步 · 11连胜 🏆",
-    note: "头号暴涨金矿！已背1500词却仅20分，周二起立即切为65m墨墨+25m主谓宾拆句激活死词！",
+    plan: 20, actual: 20, eta: "已同步 · 12连胜 🏆",
+    note: "头号暴涨金矿！已背1500词，今晚实战打通「扒马甲+胶水词」整句翻译，急救卡已上线！",
     tree: {
-      t: "🔤 英语全考点 (20 → 85–95)", s: "root", sub: "原规划18% · 实际18% · 🏆 11连胜(已背1500词)!",
+      t: "🔤 英语全考点 (20 → 85–95)", s: "root", sub: "原规划20% · 实际20% · 🏆 12连胜 & 拆句破冰!",
       c: [
         { t: "1. 词汇地基 (Day 1–30 主攻)", s: "active", sub: "★★★ 校内1.5h墨墨绝不断链", c: [
           { t: "高考 3500 高频核心词", s: "active", sub: "已稳连8天 · 控每日新词防爆池", c: [
